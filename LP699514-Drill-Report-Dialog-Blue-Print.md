@@ -1,8 +1,8 @@
-Blueprint.
-==========
+Drill Report Dialog Blue Print.
+===============================
 
 Where are we now (point A):
----------------------------
+
 Todays drill report is basically a messag dialog.
 In the GTK UI the dialog is created through calls in ReportDrills()
 in report.c, which creates a stringlist containing all values in a
@@ -47,7 +47,7 @@ HID entry points in batch.c
 
 
 Where could we go (a possible point B):
----------------------------------------
+
 1) We could create a new interactive drill report dialog (widget).
 
 2) Hookup this new drill report dialog in the GTK and Lesstif UIs.
