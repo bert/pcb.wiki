@@ -29,7 +29,9 @@ ghid_report_dialog (char *title, char *msg)
 }
 
 In gui-utils.c the function ghid_dialog_report() builds the actual
-dialog and displays the stringlist with tabulated "values" into a label
+dialog and displays the stringlist wi
+***
+th tabulated "values" into a label
 with left justification (\todo RtoL locales ?)
 
 b) In Lesstif a similar path evolves in the list of HID entry points
