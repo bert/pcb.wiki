@@ -37,7 +37,7 @@ with left justification (\todo RtoL locales ?)
 b) In Lesstif a similar path evolves in the list of HID entry points
 in main.c:
 
-<code>lesstif_hid.report_dialog           = lesstif_report_dialog;</code>
+<pre>lesstif_hid.report_dialog           = lesstif_report_dialog;</pre>
 
 Which leads to <code>lesstif_report_dialog()</code> in dialogs.c (no redirection here!).
 
