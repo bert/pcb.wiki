@@ -1,5 +1,4 @@
-
-# LP699514 Drill Report Dialog.
+## LP699514 Drill Report Dialog.
 
 # Blue Print.
 
