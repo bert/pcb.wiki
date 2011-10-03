@@ -1,5 +1,3 @@
-LP699514 - Drill Report Dialog.
-
 # Blue Print.
 
 ## Where are we now (point A):
