@@ -4,7 +4,7 @@
 
 Todays drill report is basically a messag dialog.
 
-In the GTK UI the dialog is created through calls in ReportDrills()
+In the GTK UI the dialog is created through calls in {ReportDrills()}
 in report.c, which creates a stringlist containing all values in a
 line per drill size, the columns are seperated with tabs which may
 or may not lead to some alignment of columns like this:
