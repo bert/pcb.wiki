@@ -4,13 +4,12 @@
 
 Todays drill report is basically a messag dialog.
 
-In the GTK UI the dialog is created through calls in {ReportDrills()}
+In the GTK UI the dialog is created through calls in <code>ReportDrills()</code>
 in report.c, which creates a stringlist containing all values in a
 line per drill size, the columns are seperated with tabs which may
 or may not lead to some alignment of columns like this:
 
-<code>
-"Drill Diam. (%s)\t# of Pins\t# of Vias\t# of Elements\t# Unplated\n"
+<code>"Drill Diam. (%s)\t# of Pins\t# of Vias\t# of Elements\t# Unplated\n"
 </code>
 
 This tabulated stringlist is passed to gui->report_dialog() and here
@@ -20,9 +19,7 @@ or batch?.
 a) In GTK in gtkhid-main.c the GTK HID finds ghid_report_dialog()
 in it's list of HID entry points:
 
-<code>
-  ghid_hid.report_dialog            = ghid_report_dialog;
-</code>
+<code>ghid_hid.report_dialog            = ghid_report_dialog;</code>
 
 This appears to be a placeholder, which redirects like this:
 
@@ -41,9 +38,7 @@ with left justification (\todo RtoL locales ?)
 b) In Lesstif a similar path evolves in the list of HID entry points
 in main.c:
 
-<code>
-  lesstif_hid.report_dialog           = lesstif_report_dialog;
-</code>
+<code>lesstif_hid.report_dialog           = lesstif_report_dialog;</code>
 
 Which leads to lesstif_report_dialog() in dialogs.c (no redirection here!).
 
