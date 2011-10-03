@@ -3,6 +3,7 @@
 ## Where are we now (point A):
 
 Todays drill report is basically a messag dialog.
+
 In the GTK UI the dialog is created through calls in ReportDrills()
 in report.c, which creates a stringlist containing all values in a
 line per drill size, the columns are seperated with tabs which may
