@@ -54,16 +54,21 @@ HID entry points in batch.c
 3) We could maintain a virtual toolset (struct) inside pcb as to assist
 the G-code and other exporters who could make use of this toolset.
 
-About 1):
+### About 1):
+
 A new drill report dialog could consist of a (non modal) popup dialog widow
 with OK, Cancel and other button controls.
+
 The content area of the dialog could consist of an array of cells.
 The column headings would consist of labels with (bold) texts such as Pins, Vias,
 Elements and Unplated.
+
 For the required drills in the pcb there would be one row per drill size. 
 For each row the left most column entry (for LtoR locales, for RtoL locales
 this would be mirrored) would consist of a button (with the drill sie as
 button text).
+
 The other cells would contain labels with the amount of drill holes for
 Pins, Vias, Elements and Unplated.
 
+# EOF #
