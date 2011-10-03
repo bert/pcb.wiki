@@ -2,11 +2,11 @@
 
 ## Where are we now (point A):
 
-Todays drill report is basically a messag dialog.
+Todays drill report is basically a message dialog.
 
 In the GTK UI the dialog is created through calls in <code>ReportDrills()</code>
 in report.c, which creates a stringlist containing all values in a
-line per drill size, the columns are seperated with tabs which may
+line per drill size, the columns are seperated by tabs which may
 or may not lead to some alignment of columns like this:
 
 <code>"Drill Diam. (%s)\t# of Pins\t# of Vias\t# of Elements\t# Unplated\n"
