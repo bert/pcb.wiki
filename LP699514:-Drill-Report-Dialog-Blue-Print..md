@@ -46,10 +46,7 @@ In this function the actual dialog is constructed with default
 (window manager settings ?) justifications.
 
 c) In the Batch HID there is no entry for a report dialog in the list of
-HID entry points in batch.c
-
-
-## Where could we go (a possible point B):
+HID entry points in batch.cWhere could we go (a possible point B):
 
 1) We could create a new interactive drill report dialog (widget).
 
