@@ -9,8 +9,7 @@ in report.c, which creates a stringlist containing all values in a
 line per drill size, the columns are seperated by tabs which may
 or may not lead to some alignment of columns like this:
 
-<code>"Drill Diam. (%s)\t# of Pins\t# of Vias\t# of Elements\t# Unplated\n"
-</code>
+<pre>"Drill Diam. (%s)\t# of Pins\t# of Vias\t# of Elements\t# Unplated\n"</pre>
 
 This tabulated stringlist is passed to <code>gui->report_dialog()</code> and here
 the HID mechanism dispatches to the HID GUI of choice: GTK, Lesstif
