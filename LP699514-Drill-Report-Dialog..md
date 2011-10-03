@@ -1,5 +1,7 @@
 # LP699514 - Drill Report Dialog.
 
+# Blue Print.
+
 ## Where are we now (point A):
 
 Todays drill report is basically a message dialog.
