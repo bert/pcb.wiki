@@ -31,11 +31,7 @@ ghid_report_dialog (char *title, char *msg)
 }
 </pre>
 
-In gui-utils.c the functi
-***
-
-***
-on <code>ghid_dialog_report()</code> builds the actual
+In gui-utils.c the function <code>ghid_dialog_report()</code> builds the actual
 dialog and displays the stringlist with tabulated "values" into a label
 with left justification (\todo RtoL locales ?)
 
@@ -78,5 +74,7 @@ button text).
 
 The other cells would contain labels with the amount of drill holes for
 Pins, Vias, Elements and Unplated.
+
+***
 
 Last edited: October 3rd, 2011.
