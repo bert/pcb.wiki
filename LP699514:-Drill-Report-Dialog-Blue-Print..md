@@ -12,11 +12,11 @@ or may not lead to some alignment of columns like this:
 <code>"Drill Diam. (%s)\t# of Pins\t# of Vias\t# of Elements\t# Unplated\n"
 </code>
 
-This tabulated stringlist is passed to gui->report_dialog() and here
+This tabulated stringlist is passed to <code>gui->report_dialog()</code> and here
 the HID mechanism dispatches to the HID GUI of choice: GTK, Lesstif
 or batch?.
 
-a) In GTK in gtkhid-main.c the GTK HID finds ghid_report_dialog()
+a) In GTK in gtkhid-main.c the GTK HID finds <code>ghid_report_dialog()</code>
 in it's list of HID entry points:
 
 <code>ghid_hid.report_dialog            = ghid_report_dialog;</code>
@@ -31,7 +31,7 @@ ghid_report_dialog (char *title, char *msg)
 }
 </pre>
 
-In gui-utils.c the function ghid_dialog_report() builds the actual
+In gui-utils.c the function <code>ghid_dialog_report()</code> builds the actual
 dialog and displays the stringlist with tabulated "values" into a label
 with left justification (\todo RtoL locales ?)
 
@@ -40,7 +40,7 @@ in main.c:
 
 <code>lesstif_hid.report_dialog           = lesstif_report_dialog;</code>
 
-Which leads to lesstif_report_dialog() in dialogs.c (no redirection here!).
+Which leads to <code>lesstif_report_dialog()</code> in dialogs.c (no redirection here!).
 
 In this function the actual dialog is constructed with default
 (window manager settings ?) justifications.
