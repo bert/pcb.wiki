@@ -22,11 +22,11 @@ in it's list of HID entry points:
 
 This appears to be a placeholder, which redirects like this:
 
-void
-ghid_report_dialog (char *title, char *msg)
-{
-  ghid_dialog_report (title, msg);
-}
+  void
+  ghid_report_dialog (char *title, char *msg)
+  {
+    ghid_dialog_report (title, msg);
+  }
 
 In gui-utils.c the function ghid_dialog_report() builds the actual
 dialog and displays the stringlist with tabulated "values" into a label
