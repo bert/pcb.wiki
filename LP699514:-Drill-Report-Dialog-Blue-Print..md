@@ -9,7 +9,9 @@ in report.c, which creates a stringlist containing all values in a
 line per drill size, the columns are seperated with tabs which may
 or may not lead to some alignment of columns like this:
 
+<code>
 "Drill Diam. (%s)\t# of Pins\t# of Vias\t# of Elements\t# Unplated\n"
+</code>
 
 This tabulated stringlist is passed to gui->report_dialog() and here
 the HID mechanism dispatches to the HID GUI of choice: GTK, Lesstif
@@ -24,11 +26,13 @@ in it's list of HID entry points:
 
 This appears to be a placeholder, which redirects like this:
 
+<code>
   void
   ghid_report_dialog (char *title, char *msg)
   {
     ghid_dialog_report (title, msg);
   }
+</code>
 
 In gui-utils.c the function ghid_dialog_report() builds the actual
 dialog and displays the stringlist with tabulated "values" into a label
@@ -37,7 +41,9 @@ with left justification (\todo RtoL locales ?)
 b) In Lesstif a similar path evolves in the list of HID entry points
 in main.c:
 
+<code>
   lesstif_hid.report_dialog           = lesstif_report_dialog;
+</code>
 
 Which leads to lesstif_report_dialog() in dialogs.c (no redirection here!).
 
