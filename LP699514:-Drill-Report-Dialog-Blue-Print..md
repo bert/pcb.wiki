@@ -27,10 +27,9 @@ in it's list of HID entry points:
 This appears to be a placeholder, which redirects like this:
 
 <code>
-void \n
-ghid_report_dialog (char *title, char *msg) \n
-{ \n
-  ghid_dialog_report (title, msg); \n
+void ghid_report_dialog (char *title, char *msg)
+{
+  ghid_dialog_report (title, msg);
 }
 </code>
 
