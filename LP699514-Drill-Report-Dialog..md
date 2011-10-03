@@ -1,4 +1,4 @@
-# Blue Print: LP699514 - Drill Report Dialog.
+# LP699514 - Drill Report Dialog.
 
 ## Where are we now (point A):
 
