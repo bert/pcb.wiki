@@ -1,7 +1,6 @@
-Drill Report Dialog Blue Print.
-===============================
+# Drill Report Dialog Blue Print.
 
-Where are we now (point A):
+## Where are we now (point A):
 
 Todays drill report is basically a messag dialog.
 In the GTK UI the dialog is created through calls in ReportDrills()
@@ -46,7 +45,7 @@ c) In the Batch HID there is no entry for a report dialog in the list of
 HID entry points in batch.c
 
 
-Where could we go (a possible point B):
+## Where could we go (a possible point B):
 
 1) We could create a new interactive drill report dialog (widget).
 
