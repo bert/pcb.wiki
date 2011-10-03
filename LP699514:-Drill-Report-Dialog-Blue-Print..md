@@ -18,7 +18,7 @@ or batch?.
 a) In GTK in gtkhid-main.c the GTK HID finds <code>ghid_report_dialog()</code>
 in it's list of HID entry points:
 
-<code>ghid_hid.report_dialog            = ghid_report_dialog;</code>
+<pre>ghid_hid.report_dialog            = ghid_report_dialog;</pre>
 
 This appears to be a placeholder, which redirects like this:
 
