@@ -63,6 +63,7 @@ A new drill report dialog could consist of a (non modal) popup dialog widow
 with OK, Cancel and other button controls.
 
 The content area of the dialog could consist of an array of cells.
+
 The column headings would consist of labels with (bold) texts such as Pins, Vias,
 Elements and Unplated.
 
@@ -73,5 +74,6 @@ button text).
 
 The other cells would contain labels with the amount of drill holes for
 Pins, Vias, Elements and Unplated.
+
 
 EOF
