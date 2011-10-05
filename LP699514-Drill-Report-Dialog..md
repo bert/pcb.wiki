@@ -53,7 +53,7 @@ HID entry points in batch.c.
 
 1) We could create a new interactive drill report dialog (widget).
 
-2) Hookup this new drill report dialog in the GTK and Lesstif UIs.
+2) We could hookup this new drill report dialog in the GTK and Lesstif UIs.
 
 3) We could maintain a virtual toolset (struct) inside pcb as to assist
 the G-code and other exporters who could make use of this toolset.
@@ -75,7 +75,3 @@ button text).
 
 The other cells would contain labels with the amount of drill holes for
 Pins, Vias, Elements and Unplated.
-
-***
-
-Last edited: October 3rd, 2011.
