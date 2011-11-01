@@ -12,8 +12,9 @@ There is also a bug tracking system available on the Launchpad project
 page which can be found from https://bugs.launchpad.net/pcb/.
 
 
--------------------------------------------------------------------------
-                            COPYRIGHT
+***
+
+## COPYRIGHT
 
 The pcb DXF HID is covered by the GNU General Public License.
 See the individual files for the exact copyright notices.
