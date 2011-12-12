@@ -70,7 +70,7 @@ Elements and Unplated.
 
 For the required drills in the pcb there would be one row per drill size. 
 For each row the left most column entry (for LtoR locales, for RtoL locales
-this would be mirrored) would consist of a button (with the drill sie as
+this would be mirrored) would consist of a button (with the drill size as
 button text).
 
 The other cells would contain labels with the amount of drill holes for
