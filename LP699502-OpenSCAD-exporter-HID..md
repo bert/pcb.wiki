@@ -1,1 +1,3 @@
-Blueprint.
+The OpenSCAD HID is an OpenSCAD exporter for pcb.
+
+PCB is a ...
