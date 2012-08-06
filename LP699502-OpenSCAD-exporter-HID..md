@@ -5,4 +5,4 @@ pcb is a Computer Aided Design (CAD) program for the physical design of printed 
 For installing the pcb layout editor refer to the file 'INSTALL'.
 For additional information about pcb read the manual ({toplevel directory}/doc/pcb.pdf).
 
-The OpenSCAD HID exporter is availble in the pcb bug tracking system available on the Launchpad project page which can be found at [https://bugs.launchpad.net/pcb/](https://bugs.launchpad.net/pcb/+bugs/599519).
+The OpenSCAD HID exporter patch is available in the pcb bug tracking system available on [Launchpad](https://bugs.launchpad.net/pcb/+bugs/699519) in the form of a series of patches.
