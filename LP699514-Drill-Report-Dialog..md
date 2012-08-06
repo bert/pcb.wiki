@@ -60,7 +60,7 @@ the G-code and other exporters who could make use of this toolset.
 
 ### About 1):
 
-A new drill report dialog could consist of a (non modal) popup dialog widow
+A new drill report dialog could consist of a (non modal) popup dialog window
 with OK, Cancel and other button controls.
 
 The content area of the dialog could consist of an array of cells.
