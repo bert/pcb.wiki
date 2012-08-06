@@ -13,6 +13,6 @@ page which can be found from https://bugs.launchpad.net/pcb/.
 
 ## COPYRIGHT
 
-The pcb DXF HID is covered by the GNU General Public License.
+The pcb DXF HID is covered by the GNU General Public License version 2 or any later version.
 
 See the individual files for the exact copyright notices.
