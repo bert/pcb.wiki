@@ -1,14 +1,12 @@
 The HTML-5 HID is a Hyper Text Markup Language exporter for pcb.
 
-pcb is a Computer Aided Design (CAD) program for the physical
-design of printed circuit boards.
+pcb is a Computer Aided Design (CAD) program for the physical design of printed circuit boards.
 
-For installing the release refer to the file 'INSTALL'.
-For additional information read the manual ({toplevel directory}/doc/pcb.pdf) 
+For installing the pcb layout editor refer to the file 'INSTALL'.
 
-If you are updating you may wish to read the ChangeLog.
+For additional information about pcb read the manual ({toplevel directory}/doc/pcb.pdf).
 
-There is also a bug tracking system available on the Launchpad project
+There is a bug tracking system for pcb available on the Launchpad project
 page which can be found from https://bugs.launchpad.net/pcb/.
 
 ## COPYRIGHT
