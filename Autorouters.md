@@ -87,13 +87,14 @@ The mainboard and memboard demos are parts of hardware accelerator for PCB routi
 based on the routing algorithms used in MUCS-PCB.
 This accelerator was designed using MUCS-PCB tools and nicely demonstrates that
 it's not only compilers which have bootstrapping problems ;).
-A photo of a populated mainboard can be found
-![here](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/mainphoto.jpg).
 
-Last but not least: the TREE board (photos
-[front](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/treefront.jpg),
-[close up](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/treeclose.jpg)
-and [back](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/treeback.jpg) ).
+A photo of a populated mainboard
+![mainphoto](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/mainphoto.jpg).
+
+Last but not least: the TREE board photos
+![treefront](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/treefront.jpg),
+![treeclose up](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/treeclose.jpg)
+and ![treeback](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/treeback.jpg) ).
 The TREE is a reconfigurable logic board base around a pair of Xilinx gate
 arrays (an XC4006 and an XC3020) and an Hitachi H8 microcontroller.
 The gate arrays can be programmed from a Sun workstation using Viewlogic
