@@ -17,7 +17,7 @@ MUCS-PCB consists of:
      - procore - an automated rip-up global router using simulated annealing
        techniques to achieve excellent results
 
-A fuller description of the routers can be found [here](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/routers.php).
+A fuller description of the routers can be found in the attachment below.
 
 MUCS-PCB is available under the terms of the [Free Software Foundation](http://www.fsf.org/)'s
 [GNU General Public License version 2](http://www.gnu.org/licenses/gpl.html). 
@@ -113,7 +113,7 @@ A dozen or so TREE boards have been produced and are used in this department to 
 
 -----
 
-# Routers (trackers)
+# Attachment: Routers (trackers)
 
 Two classes of routers were implemented: Serial Routers and Global Routers:
 
