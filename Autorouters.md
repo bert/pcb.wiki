@@ -88,7 +88,7 @@ based on the routing algorithms used in MUCS-PCB.
 This accelerator was designed using MUCS-PCB tools and nicely demonstrates that
 it's not only compilers which have bootstrapping problems ;).
 A photo of a populated mainboard can be found
-[here](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/mainphoto.jpg).
+![here](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/mainphoto.jpg).
 
 Last but not least: the TREE board (photos
 [front](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/treefront.jpg),
