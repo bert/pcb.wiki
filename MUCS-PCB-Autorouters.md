@@ -79,22 +79,34 @@ Postscript / TeX DVI copies of the (out of date) manual.
 
 ## Unix plot images of the demo.
 
-PCBs can be found here: [madarch](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/madarch.png),
-[mainboard](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/mainboard.png),
-[memboard](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/memboard.png), [timu](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/timu.png),
+Plot images if PCBs:
+
+![madarch](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/madarch.png)
+
+![mainboard](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/mainboard.png)
+
+![memboard](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/memboard.png)
+
+![timu](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/timu.png),
+
 
 The mainboard and memboard demos are parts of hardware accelerator for PCB routing
 based on the routing algorithms used in MUCS-PCB.
+
 This accelerator was designed using MUCS-PCB tools and nicely demonstrates that
 it's not only compilers which have bootstrapping problems ;).
 
 A photo of a populated mainboard
+
 ![mainphoto](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/mainphoto.jpg).
 
-Last but not least: the TREE board photos
-![treefront](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/treefront.jpg),
+Last but not least: the TREE board photos":
+
+![treefront](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/treefront.jpg)
+
 ![treeclose up](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/treeclose.jpg)
-and ![treeback](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/treeback.jpg)
+
+![treeback](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/treeback.jpg)
 
 The TREE is a reconfigurable logic board base around a pair of Xilinx gate
 arrays (an XC4006 and an XC3020) and an Hitachi H8 microcontroller.
