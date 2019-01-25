@@ -48,7 +48,7 @@ http://amichalec.net/2015/10/kicad-upgrade/  Posted on 2015/10/27 by andy.
 
 https://github.com/iank/route1  Last commit:  Aug 11, 2013.
 
-https://github.com/vygr/C-PCB  Last commit: Apr 13, 2016.
+https://github.com/vygr/C-PCB  Last commit: Dec 29, 2018.
 
 https://launchpad.net/qautorouter  Last commit: July 14, 2014.
 
