@@ -281,3 +281,90 @@ Peter Clifton - PCB colour scheme.
 Last Updated: July 7, 2009
 
 Comments to: [Anthony Blake](mailto:tonyb33@gmail.com)
+
+-----
+
+# Detour Optimization
+
+(Retrieved from: https://web.archive.org/web/20110227055406/http://anthonix.resnet.scms.waikato.ac.nz/toporouter/detour.html
+, no pictures available)
+
+The new detour optimization is more inclined to rip up in order to optimize.
+
+The following is a selection of boards comparing the differences.
+
+In all cases, the optimization improved the wiring, and sometimes resulted in
+a higher net completion rate.
+
+In most cases, the runtime increased, however in others, such as the Meggy Jr,
+the runtime decreased as the router closed in on a solution faster.
+
+The laminator had fewer successful nets, but those that were successful had
+better detours.
+
+In some cases, applying the detour optimizations at an earlier stage produced
+even better results, as shown in the Meggy Jr and LED results.
+
+In some other boards the results were worse. The further possible optimization will be explored later with probabilistic algorithms and machine learning.
+
+## Flare Genesis
+
+[Flare Genesis autorouted]()
+
+[Flare Genesis toporouted]()
+
+[Flare Genesis toporouted]()
+
+[Flare Genesis toporouted]()
+
+### Flare Genesis (autorouted / toporouted A, B, C)
+
+Router                           | Total Nets | Completed Nets | Wiring Length (inches) | Runtime (seconds) |
+---------------------------------|------------|----------------|------------------------|-------------------|
+Autorouter                       |        123 |            123 |                60.7064 |              << 1 |
+Toporouter (before optimization) |        123 |            123 |                52.7943 |             2.724 |
+Toporouter (detour optimization) |        123 |            123 |                49.3204 |             3.248 |
+Toporouter (best optimization)   |        123 |            123 |                47.9989 |             3.542 |
+
+## Meggy Jr
+
+[Meggy Jr autorouted]()
+
+[Meggy Jr toporouted]()
+
+[Meggy Jr toporouted]()
+
+[Meggy Jr toporouted]()
+
+### Meggy Jr (autorouted / toporouted A, B, C)
+
+Router                           | Total Nets | Completed Nets | Wiring Length (inches) | Runtime (seconds) |
+---------------------------------|------------|----------------|------------------------|-------------------|
+Autorouter                       |        158 |            145 |               194.4455 |                ~6 |
+Toporouter (before optimization) |        158 |            158 |               190.8683 |            44.966 |
+Toporouter (detour optimization) |        158 |            158 |               188.7315 |            42.496 |
+Toporouter (best optimization) |          158 |            158 |               160.0793 |            51.541 |
+## Test
+
+[Test autorouted]()
+
+[Test toporouted]()
+
+[Test toporouted]()
+
+### Test (autorouted / toporouted / toporouter with detour optimization)
+
+Router                           | Total Nets | Completed Nets | Wiring Length (inches) | Runtime (seconds) |
+---------------------------------|------------|----------------|------------------------|-------------------|
+Autorouter                       |         11 |             11 |                 9.9016 |                ~2 |
+Toporouter (before optimization) |         11 |             11 |                 8.9696 |             0.332 |
+Toporouter (detour optimization) |         11 |             11 |                 8.3151 |             0.424 |
+
+
+Last Updated: July 7, 2009
+
+Comments to: [Anthony Blake](mailto:tonyb33@gmail.com)
+
+-----
+
+# snippets
