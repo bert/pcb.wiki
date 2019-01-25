@@ -94,9 +94,11 @@ A photo of a populated mainboard
 Last but not least: the TREE board photos
 ![treefront](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/treefront.jpg),
 ![treeclose up](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/treeclose.jpg)
-and ![treeback](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/treeback.jpg) ).
+and ![treeback](http://apt.cs.manchester.ac.uk/apt/projects/tools/mucs-pcb/images/treeback.jpg)
+
 The TREE is a reconfigurable logic board base around a pair of Xilinx gate
 arrays (an XC4006 and an XC3020) and an Hitachi H8 microcontroller.
+
 The gate arrays can be programmed from a Sun workstation using Viewlogic
 ViewDraw schematic capture or using VHDL synthesis.
 The board itself has as I/O devices:
