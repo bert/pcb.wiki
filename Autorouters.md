@@ -36,6 +36,8 @@ https://github.com/StefanSalewski/Ruby-PCB-Router
 
 https://github.com/bert/pcb/blob/master/src/autoroute.c
 
+https://github.com/Engidea/FreeRoutingNew
+
 https://github.com/freerouting/freerouting
 
 https://github.com/nikropht/FreeRouting
