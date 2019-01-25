@@ -369,7 +369,7 @@ Comments to: [Anthony Blake](mailto:tonyb33@gmail.com)
 
 # Snippets
 
-## Snippets 1
+## Snippet \#1
 
 PCB includes a topological autorouter named Toporouter, developed by Anthony Blake
 in a Google-funded open source project mentored by DJ Delorie in 2008.
