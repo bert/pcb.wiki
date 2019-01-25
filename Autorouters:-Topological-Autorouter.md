@@ -379,7 +379,7 @@ Tal Dayan's 1997 PhD thesis, "Rubberband based topological router".
 
 This router has meanwhile been adapted for use with the open-source KiCad project as well.
 
-## Snippet 2
+## Snippet \#2
 
 If you want to have a play with new parameters, hybrid_router() in
 toporouter.c would be a good place to start.
@@ -396,7 +396,7 @@ to a dialog in PCB.
 
 -Anthony
 
-## Snippet 3
+## Snippet \#3
 
 OK, --enable-toporouter-output is for debugging.
 
@@ -418,7 +418,7 @@ Best wishes,
 
 Stefan Salewski
 
-## Snippet 4
+## Snippet \#4
 
 All my knowledge is from this list: toporouter works more or less fine
 with boards with no existing traces.
@@ -429,7 +429,7 @@ and bottom layer), pressed key "O" to optimize rats nest and :toporouter().
 Toporouter uses the active layers for traces, so I deactivate layers called
 "unused" before.
 
-Generally in less than one minute toporoter is finished and traces are
+Generally in less than one minute toporouter is finished and traces are
 drawn in PCB board.
 
 Stefan Salewski
