@@ -367,4 +367,69 @@ Comments to: [Anthony Blake](mailto:tonyb33@gmail.com)
 
 -----
 
-# snippets
+# Snippets
+
+## Snippets 1
+
+PCB includes a topological autorouter named Toporouter, developed by Anthony Blake
+in a Google-funded open source project mentored by DJ Delorie in 2008.
+
+It is mostly based on an implementation of the algorithms described in
+Tal Dayan's 1997 PhD thesis, "Rubberband based topological router".
+
+This router has meanwhile been adapted for use with the open-source KiCad project as well.
+
+## Snippet 2
+
+If you want to have a play with new parameters, hybrid_router() in
+toporouter.c would be a good place to start.
+
+From there you can change stuff like the thresholds for ROAR, number of iterations,
+termination conditions (effort), order and frequency of wiring optimization passes.
+
+the results can sometimes be quite interesting even with minor modifications.
+
+Just be careful not to waste too much time tuning for a specific board.
+
+I guess if someone had some time it wouldn't be too hard to push all that stuff through
+to a dialog in PCB.
+
+-Anthony
+
+## Snippet 3
+
+OK, --enable-toporouter-output is for debugging.
+
+But for PCB20091103 I do see no difference if built with
+--enable-toporouter-output or --disable-toporouter-output.
+
+I have checked with GTK and Lesstif GUI and tut1.pcb -- final routing
+result is fine when traces are copied back to pcb program.
+
+(Filesize of PCB program is increased with --enable-toporouter-output,
+so it has an effect. grep command shows me cairo operations in ifdef
+TOPO_OUTPUT constructs, so it is not a fake.)
+
+It there only a visible effect of --enable-toporouter-output for the
+experimental OpenGL branch?
+Or only if --enable-debug is set at the same time?
+
+Best wishes,
+
+Stefan Salewski
+
+## Snippet 4
+
+All my knowledge is from this list: toporouter works more or less fine
+with boards with no existing traces.
+
+So I used tut1.pcb, deleted all existing traces and polygons (all in top
+and bottom layer), pressed key "O" to optimize rats nest and :toporouter().
+
+Toporouter uses the active layers for traces, so I deactivate layers called
+"unused" before.
+
+Generally in less than one minute toporoter is finished and traces are
+drawn in PCB board.
+
+Stefan Salewski
