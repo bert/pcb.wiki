@@ -32,6 +32,8 @@ http://apt.cs.manchester.ac.uk/projects/tools/mucs-pcb/
 
 http://www.ssalewski.de/Router.html.en
 
+https://github.com/StefanSalewski/Ruby-PCB-Router
+
 https://github.com/bert/pcb/blob/master/src/autoroute.c
 
 https://github.com/nikropht/FreeRouting
