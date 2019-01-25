@@ -42,6 +42,8 @@ https://github.com/nikropht/FreeRouting
 
 https://github.com/sephamorr/FreeRoute
 
+http://amichalec.net/2015/10/kicad-upgrade/
+
 https://github.com/iank/route1
 
 https://github.com/vygr/C-PCB
