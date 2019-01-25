@@ -17,13 +17,13 @@ I know what happened about Zuken and FreeRouting. Despite its coded in Java, it 
 
 Just for information, some URLs about PCB autorouting projects;
 
-https://github.com/markemer/pcb/blob/master/src/toporouter.c
+https://github.com/bert/pcb/blob/master/src/toporouter.c
 
 http://apt.cs.manchester.ac.uk/projects/tools/mucs-pcb/
 
 http://www.ssalewski.de/Router.html.en
 
-https://github.com/markemer/pcb/blob/master/src/autoroute.c
+https://github.com/bert/pcb/blob/master/src/autoroute.c
 
 https://github.com/sephamorr/FreeRoute
 
