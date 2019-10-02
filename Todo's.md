@@ -4,87 +4,87 @@
 
 - [ ] Update the User Manual. In 1997, Richard Stallman wrote: “The biggest deficiency in free operating systems is not in the software — it is the lack of good free manuals that we can include in these systems.”
 
-- [ ] Include a chapter on the Topological router in User Manual. 
+   - [ ] Include a chapter on the Topological router in User Manual. 
 
-- [ ] Include DJ's Getting Started in the User Manual. 
+   - [ ] Include DJ's Getting Started in the User Manual. 
 
-- [ ] Extend Getting Started for both autorouter and topological router. 
+   - [ ] Extend Getting Started for both autorouter and topological router. 
 
-- [ ] Add more step-by-step / tutorials / examples for existing exporters: 
+   - [ ] Add more step-by-step / tutorials / examples for existing exporters: 
 
-- [ ] Usage of Nelma. 
+      - [ ] Usage of Nelma. 
 
-- [ ] Usage of GSvit. 
+      - [ ] Usage of GSvit. 
 
-- [ ] Usage of Blind and buried vias. 
+   - [ ] Usage of Blind and buried vias. 
 
-## I18n / L11n: 
+- [ ] I18n / L11n: 
 
-- [ ] Get more translators --> better and more language translations. 
+   - [ ] Get more translators --> better and more language translations. 
 
-- [ ] Update the Dutch translations. 
+   - [ ] Update the Dutch translations. 
 
-- [ ] Update the French translations. 
+   - [ ] Update the French translations. 
 
-- [ ] Update the Cyrillic translations. 
+   - [ ] Update the Cyrillic translations. 
 
-- [ ] Use Launchpad for common translations. 
+   - [ ] Use Launchpad for common translations. 
 
-- [ ] Check on what should be translatable strings. 
+   - [ ] Check on what should be translatable strings. 
 
-- [ ] Check on plural forms in exotic languages (Japanese, etc). 
+   - [ ] Check on plural forms in exotic languages (Japanese, etc). 
 
-- [ ] Respect "Right-To-Left" reading users (Arabic, GUI layouts ?). 
+   - [ ] Respect "Right-To-Left" reading users (Arabic, GUI layouts ?). 
 
 - [ ] Unify and combine the READMEs. 
 
 - [ ] Assist the User with repetitive tasks. 
 
-## Routing: 
+- [ ] Routing: 
 
-- [ ] Respect the "outline", "invisible", "route" and non-copper layers with the autorouter. 
+   - [ ] Respect the "outline", "invisible", "route" and non-copper layers with the autorouter. 
 
-- [ ] Respect the "outline", "invisible", "route" and non-copper layers with the toporouter. 
+   - [ ] Respect the "outline", "invisible", "route" and non-copper layers with the toporouter. 
 
-- [ ] Add via placement to the toporouter. 
+   - [ ] Add via placement to the toporouter. 
 
-- [ ] Respect the "keepout" layer. 
+   - [ ] Respect the "keepout" layer. 
 
-- [ ] Importing routing style and other data from the netlist (if available). 
+   - [ ] Importing routing style and other data from the netlist (if available). 
 
-## GUIs: 
+- [ ] GUIs: 
 
-- [ ] Implement the "lessgtk" GUI: 
+   - [ ] Implement the "lessgtk" GUI: 
 
-   - [ ] Separate layout window for artwork (primary screen). 
+      - [ ] Separate layout window for artwork (primary screen). 
 
-   - [ ] Separate window for buttonbox and pull-down menu-items (secondary screen). 
+      - [ ] Separate window for buttonbox and pull-down menu-items (secondary screen). 
 
-   - [ ] Activate buttonbox (popup dialog) with Right Mouse Button (RMB). 
+      - [ ] Activate buttonbox (popup dialog) with Right Mouse Button (RMB). 
 
-- [ ] More routing styles (in pull-down combo-box ?). 
+   - [ ] More routing styles (in pull-down combo-box ?). 
 
-- [ ] Make the use and visibility of the trackball configurable. 
+   - [ ] Make the use and visibility of the trackball configurable. 
 
-- [ ] HTML5 (+java) GUI (web based pcb layout designer). 
+   - [ ] HTML5 (+java) GUI (web based pcb layout designer). 
 
-- [ ] Android GUI for tablets and smart-phones. 
+   - [ ] Android GUI for tablets and smart-phones. 
 
-- [ ] QT GUI ? 
+   - [ ] QT GUI ? 
 
-- [ ] wxWindows for native Microsoft windows look-and-feel UX. 
+   - [ ] wxWindows for native Microsoft windows look-and-feel UX. 
 
-## Netlist: 
+- [ ] Netlist: 
 
-- [ ] Layout vs netlist/schematic check or just trust the "import schematic" netlist. 
+   - [ ] Layout vs netlist/schematic check or just trust the "import schematic" netlist. 
 
-- [ ] Rebuilding a netlist from scratch, based on connectivity of copper layers/wire bridges. 
+   - [ ] Rebuilding a netlist from scratch, based on connectivity of copper layers/wire bridges. 
 
-- [ ] Introduce a "wire" layer for wire bridges. 
+   - [ ] Introduce a "wire" layer for wire bridges. 
 
-- [ ] Connectivity for wire bridges. 
+   - [ ] Connectivity for wire bridges. 
 
-- [ ] Add a configurable watch for the source schematics. If the source is newer than pcb layout (on startup/during layout time) update the netlist [Off, Auto-mode or Interactive-mode (popup dialog)]. 
+   - [ ] Add a configurable watch for the source schematics. If the source is newer than pcb layout (on startup/during layout time) update the netlist [Off, Auto-mode or Interactive-mode (popup dialog)]. 
 
 - [ ] Layer definition awareness (copper, non-copper, soldermask, comments, silk, outline, anti-mask, keepout). 
 
@@ -122,123 +122,123 @@
 
 - [x] Codacy automated code review 
 
-## Under the hood structural improvements:
+- [ ] Under the hood structural improvements:
 
-- [ ] Start a pcb-5.x.y development blueprint 
+   - [x] Start a pcb-5.x.y development blueprint 
 
-- [ ] Start a pcb-5.x.y branch "devel" ? 
+   - [ ] Start a pcb-5.x.y branch "devel" ? 
 
-- [ ] Object Oriented approach in source tree / files. 
+   - [ ] Object Oriented approach in source tree / files. 
 
-- [ ] libpcb for helper functions or abstraction stuff ? 
+   - [ ] libpcb for helper functions or abstraction stuff ? 
 
-- [ ] Pin/pad/traces know to which net they belong (cross reference index). 
+   - [ ] Pin/pad/traces know to which net they belong (cross reference index). 
 
 - [ ] Developer documentation ! 
 
-- [ ] Doxygenation of source files. 
+   - [ ] Doxygenation of source files. 
 
-- [ ] Descriptions of "state machines" within actions and Drakon flow diagrams. 
+   - [ ] Descriptions of "state machines" within actions and Drakon flow diagrams. 
 
 ## Plug-ins/Importers/Exporters: 
 
-*[] Breakout plug-in for BGAs. 
+- [ ] Breakout plug-in for BGAs. 
 
-*[] MUCS manhattan router plug-in. 
+- [ ] MUCS "Manhattan style" router plug-in. 
 
-*[] Pcb shopper quotation plug-in. 
+- [ ] Pcb shopper quotation plug-in. 
 
-*[] Stripline/Double Stripline/Microstrip Impedance Calculator plug-in. 
+- [ ] Stripline/Double Stripline/Microstrip Impedance Calculator plug-in. 
 
-*[] Entity inspector/editor plug-in. 
+- [ ] Entity inspector/editor plug-in. 
 
-*[] Serpentine length matching plug-in. 
+- [ ] Serpentine length matching plug-in. 
 
-*[] Differential pair routing plug-in. 
+- [ ] Differential pair routing plug-in. 
 
-*[] Panelize plug-in. 
+- [ ] Panelize plug-in. 
 
-*[] Bus routing plug-in. 
+- [ ] Bus routing plug-in. 
 
-*[] Push and Shove routing plug-in. 
+- [ ] Push and Shove routing plug-in. 
 
-*[] Parasitic capacitance/inductance extraction plug-in. 
+- [ ] Parasitic capacitance/inductance extraction plug-in. 
 
-*[] Load plug-ins on demand. 
+- [ ] Load plug-ins on demand. 
 
-*[] Bill of Materials in MarkDown format (for OSH Park project descriptions and other net publishing). 
+- [ ] Bill of Materials in MarkDown format (for OSH Park project descriptions and other net publishing). 
 
-*[] Ignore the "invisible" layer while generating gerber files. 
+- [ ] Ignore the "invisible" layer while generating gerber files. 
 
-*[] Ignore the "invisible" layer while DRC. 
+- [ ] Ignore the "invisible" layer while DRC. 
 
- ## Netlist import: 
+- [ ] Netlist import: 
 
-*[] QUCS schematic / netlist import. 
+   - [ ] QUCS schematic / netlist import. 
 
-*[] TinyCAD schematic / netlist import. 
+   - [ ] TinyCAD schematic / netlist import. 
 
-## File exchange: 
+- [ ] File exchange: 
 
-*[] IDF importer/exporter (ECAD <--> MCAD). 
+   - [ ] IDF importer/exporter (ECAD <--> MCAD). 
 
-*[] XML importer/exporter. 
+   - [ ] XML importer/exporter. 
 
-*[] DXF importer/exporter  (<--> MCAD). 
+   - [ ] DXF importer/exporter  (<--> MCAD). 
 
-*[] DSN importer/exporter (<--> external routing). 
+   - [ ] DSN importer/exporter (<--> external routing). 
 
-*[] Verilog-AMS exporter (--> simulation / analysis, see Albert Davis's talk FOSDEM-2015). 
+   - [ ] Verilog-AMS exporter (--> simulation / analysis, see Albert Davis's talk FOSDEM-2015). 
 
-*[] GnuCAP exporter (--> simulation / analysis). 
+   - [ ] GnuCAP exporter (--> simulation / analysis). 
 
-*[] Gerber files as a background (for reverse engineering). 
+- [ ] Gerber files as a background (for reverse engineering). 
 
-*[] Import gerber project (for reverse engineering). 
+- [ ] Import gerber project (for reverse engineering). 
 
-*[] Geometric model representation: 
+- [ ] Geometric model representation: 
 
-*[] VRML exporter (--> eye-candy for visualisation / sales pitch). 
+   - [ ] VRML exporter (--> eye-candy for visualisation / sales pitch). 
 
-*[] OpenSCAD exporter (--> MCAD integration / 3D printing / mock-up). 
+   - [ ] OpenSCAD exporter (--> MCAD integration / 3D printing / mock-up). 
 
-*[] STEP exporter (--> MCAD integration). 
+   - [ ] STEP exporter (--> MCAD integration). 
 
-*[] DXF exporter (--> MCAD integration). 
+   - [ ] DXF exporter (--> MCAD integration). 
 
-*[] STL exporter (--> MCAD integration / 3D printing / mock-up). 
+   - [ ] STL exporter (--> MCAD integration / 3D printing / mock-up). 
 
-### Electro magnetics exporters: 
+- [ ] Electro magnetics exporters: 
 
-*[] Validate workflow for GSvit. 
+   - [ ] Validate workflow for GSvit. 
 
-*[] Validate workflow for Nelma. 
+   - [ ] Validate workflow for Nelma. 
 
 ## Other platforms and dependencies: 
 
-*[] Migrate to GNOME/GTK3 … when ? 
+- [ ] Migrate to GNOME/GTK3 … when ? 
 
-*[] Migrate to GNOME/GTK4 … when ? 
+- [ ] Migrate to GNOME/GTK4 … when ? 
 
-*[] QT3 ? 
+- [ ] QT3 ? 
 
-*[] QT4 ? 
+- [ ] QT4 ? 
 
-*[] QT 5 ? 
+- [ ] QT 5 ? 
 
-*[] Cygwin port for windows. 
+- [ ] Cygwin port for windows. 
 
-*[] W32 port with minipack ? 
+- [ ] W32 port with minipack ? 
 
-*[] WIN32 port with a NSIS installer ? 
+- [ ] WIN32 port with a NSIS installer ? 
 
-*[] Flatpak (http://flatpak.org) pcb packages for multiple linux distributions ? 
+- [ ] Flatpak (http://flatpak.org) pcb packages for multiple linux distributions ? 
 
-*[] Ubuntu PPA by developers ? 
+- [ ] Ubuntu PPA by developers ? 
 
-*[x] Charles Parker. 
+   - [x] Charles Parker. 
 
-*[] Bert Timmerman. 
+   - [ ] Bert Timmerman. 
 
 ... 
 
@@ -246,24 +246,28 @@
 
 ## Road map: 
 
-It's releatively easy to re-schedule Launchpad bug reports and switch them to other releases. 
+* It's releatively easy to re-schedule Launchpad bug reports and switch them to other releases. 
 
-Minor version number increments apply to releases requiring pcb native file format changes, micro version number increments apply to releases without pcb native file format changes. 
+* Minor version number increments apply to releases requiring pcb native file format changes, micro version number increments apply to releases without pcb native file format changes. 
 
 ## Release schedule: 
 
+- [x] pcb-4.1.1 (April 2018): bugfixes and new features (not requiring a file format change). 
 
-*[x] pcb-4.1.1 (April 2018): bugfixes and new features (not requiring a file format change). 
+- [x] pcb-4.1.2 (May 2018): bugfixes and new features (not requiring a file format change). 
 
-*[x] pcb-4.1.2 (May 2018): bugfixes and new features (not requiring a file format change). 
+- [x] pcb-4.1.3 (September 2018 ?): bugfixes and new features (not requiring a file format change). 
 
-*[x] pcb-4.1.3 (September 2018 ?): bugfixes and new features (not requiring a file format change). 
+- [x] pcb-4.2.0 (December 2018): bugfixes and new feature (requiring a file format change). 
 
-*[x] pcb-4.2.0 (December 2018): bugfixes and new feature (requiring a file format change). 
+- [ ] pcb-4.2.1 (October 2019 ?): bugfixes and new features (not requiring a file format change). 
 
-*[] pcb-4.2.1 (October 2019 ?): bugfixes and new features (not requiring a file format change). 
+- [ ] pcb-4.2.2 (December 2019?): bugfixes. 
 
-*[] pcb-4.2.2 (December 2019?): bugfixes. 
+- [ ] pcb-5.0.0 (December 2020 ?):
 
-*[] pcb-5.0.0 (December 2020 ?): Object Oriented approach in source tree files. 
+   - [ ] Object Oriented approach in source tree files.
+
+   - [ ] ...
+
 
