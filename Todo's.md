@@ -252,11 +252,13 @@
 
 ### Release schedule: 
 
-- [x] pcb-4.0.0 (January 2017).
+- [x] pcb-4.0.0 (January 2017): bugfixes and new feature (requiring a file format change).
 
-- [x] pcb-4.0.1 (May 2017).
+- [x] pcb-4.0.1 (May 2017): bugfixes and new features (not requiring a file format change).
 
-- [x] pcb-4.0.2 (September 2017).
+- [x] pcb-4.0.2 (September 2017): bugfixes and new features (not requiring a file format change).
+
+- [x] pcb-4.1.0 (January 2018): bugfixes and new feature (requiring a file format change).
 
 - [x] pcb-4.1.1 (April 2018): bugfixes and new features (not requiring a file format change). 
 
@@ -268,7 +270,7 @@
 
 - [ ] pcb-4.2.1 (October 2019 ?): bugfixes and new features (not requiring a file format change). 
 
-- [ ] pcb-4.2.2 (December 2019 ?): bugfixes. 
+- [ ] pcb-4.2.2 (December 2019 ?): bugfixes and new features (not requiring a file format change). 
 
 - [ ] pcb-5.0.0 (December 202x ?):
 
