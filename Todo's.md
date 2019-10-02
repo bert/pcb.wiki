@@ -250,7 +250,7 @@
 
 * Minor version number increments apply to releases requiring pcb native file format changes, micro version number increments apply to releases without pcb native file format changes. 
 
-## Release schedule: 
+### Release schedule: 
 
 - [x] pcb-4.1.0 (January 2018).
 
