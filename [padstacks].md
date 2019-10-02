@@ -48,29 +48,29 @@ Examples: 1150 = 11.50 mm or 11500 μm, 150 = 1.50 mm or 1500 μm, 15 = 0.15 mm 
 
 <b> This leads to one unit being 1/100th of a mm, or a centi-milimeter ... a [cmm] </b> :wink:
 
-c150h90 where “c” denotes a Circular land with a 1.50 diameter and H denotes a hole size of 0.90 mm
+c150h90 where "c" denotes a Circular land with a 1.50 diameter and "h" denotes a hole size of 0.90 mm
 
-v50h25 where a “v” denotes a via with a 0.50 mm land (default Circular land) and H denotes a 0.25 mm hole
+v50h25 where a "v" denotes a via with a 0.50 mm land (default Circular land) and "h" denotes a 0.25 mm hole
 
-s150h90 where “s” denotes a 1.50 Square land and H denotes a hole size of 0.90 mm
+s150h90 where "s" denotes a 1.50 Square land and "h" denotes a hole size of 0.90 mm
 
-s350 where ‘s” denotes a square SMT land size of 3.50 mm
+s350 where "s" denotes a square SMT land size of 3.50 mm
 
-r200_100 where “r” denotes a Rectangular SMT land 2.00 mm land length X 1.00 mm land width
+r200_100 where "r" denotes a Rectangular SMT land 2.00 mm land length X 1.00 mm land width
 
-b300_150 where “b” denotes a SMT Oblong land size of 3.00 mm X 1.50 mm
+b300_150 where "b" denotes a SMT Oblong land size of 3.00 mm X 1.50 mm
 
-b400_200h100 where “b” denotes an Oblong land size of 4.00 mm length X 2.00 mm width and 1.00 mm hole
+b400_200h100 where "b" denotes an Oblong land size of 4.00 mm length X 2.00 mm width and 1.00 mm hole
 
-d300_150 where “d” denotes land with one circular end and one square end (looks like a D) 3.00 mm X 1.50 mm
+d300_150 where "d" denotes land with one circular end and one square end (looks like a D) 3.00 mm X 1.50 mm
 
-v30h15l1-3 where “v” denotes a 0.30 mm blind via with 0.15 mm Hole; 1 is the starting layer, 3 is the end layer
+v30h15l1-3 where "v" denotes a 0.30 mm blind via with 0.15 mm Hole; 1 is the starting layer, 3 is the end layer
 
 r200_100r5 = Rounded Rectangular 2 mm X 1 mm X 0.05 mm radius corners
 
 r200_100c10 = Chamfered Rectangular 2mm X 1 mm X 0.1 mm chamfered corners
 
-v30h15l3-6 where “v” denotes a 0.30 mm buried via with 0.15 Hole; 3 is the starting layer, 6 is the end layer
+v30h15l3-6 where "v" denotes a 0.30 mm buried via with 0.15 Hole; 3 is the starting layer, 6 is the end layer
 
 ## Modifiers that are used when padstack features are different than the defaults
 
