@@ -252,19 +252,21 @@
 
 ## Release schedule: 
 
+- [x] pcb-4.1.0 (January 2018).
+
 - [x] pcb-4.1.1 (April 2018): bugfixes and new features (not requiring a file format change). 
 
 - [x] pcb-4.1.2 (May 2018): bugfixes and new features (not requiring a file format change). 
 
-- [x] pcb-4.1.3 (September 2018 ?): bugfixes and new features (not requiring a file format change). 
+- [x] pcb-4.1.3 (October 2018): bugfixes and new features (not requiring a file format change). 
 
-- [x] pcb-4.2.0 (December 2018): bugfixes and new feature (requiring a file format change). 
+- [x] pcb-4.2.0 (February 2019): bugfixes and new feature (requiring a file format change). 
 
 - [ ] pcb-4.2.1 (October 2019 ?): bugfixes and new features (not requiring a file format change). 
 
-- [ ] pcb-4.2.2 (December 2019?): bugfixes. 
+- [ ] pcb-4.2.2 (December 2019 ?): bugfixes. 
 
-- [ ] pcb-5.0.0 (December 2020 ?):
+- [ ] pcb-5.0.0 (December 202x ?):
 
    - [ ] Object Oriented approach in source tree files.
 
