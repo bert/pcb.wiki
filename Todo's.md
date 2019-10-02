@@ -2,143 +2,143 @@
 
 ## User experience (UX): 
 
-*[] Update the User Manual. In 1997, Richard Stallman wrote: “The biggest deficiency in free operating systems is not in the software — it is the lack of good free manuals that we can include in these systems.”
+- [ ] Update the User Manual. In 1997, Richard Stallman wrote: “The biggest deficiency in free operating systems is not in the software — it is the lack of good free manuals that we can include in these systems.”
 
-*[] Include a chapter on the Topological router in User Manual. 
+- [ ] Include a chapter on the Topological router in User Manual. 
 
-*[] Include DJ's Getting Started in the User Manual. 
+- [ ] Include DJ's Getting Started in the User Manual. 
 
-*[] Extend Getting Started for both autorouter and topological router. 
+- [ ] Extend Getting Started for both autorouter and topological router. 
 
-*[] Add more step-by-step / tutorials / examples for existing exporters: 
+- [ ] Add more step-by-step / tutorials / examples for existing exporters: 
 
-*[] Usage of Nelma. 
+- [ ] Usage of Nelma. 
 
-*[] Usage of GSvit. 
+- [ ] Usage of GSvit. 
 
-*[] Usage of Blind and buried vias. 
+- [ ] Usage of Blind and buried vias. 
 
 ## I18n / L11n: 
 
-*[] Get more translators --> better and more language translations. 
+- [ ] Get more translators --> better and more language translations. 
 
-*[] Update the Dutch translations. 
+- [ ] Update the Dutch translations. 
 
-*[] Update the French translations. 
+- [ ] Update the French translations. 
 
-*[] Update the Cyrillic translations. 
+- [ ] Update the Cyrillic translations. 
 
-*[] Use Launchpad for common translations. 
+- [ ] Use Launchpad for common translations. 
 
-*[] Check on what should be translatable strings. 
+- [ ] Check on what should be translatable strings. 
 
-*[] Check on plural forms in exotic languages (Japanese, etc). 
+- [ ] Check on plural forms in exotic languages (Japanese, etc). 
 
-*[] Respect "Right-To-Left" reading users (Arabic, GUI layouts ?). 
+- [ ] Respect "Right-To-Left" reading users (Arabic, GUI layouts ?). 
 
-*[] Unify and combine the READMEs. 
+- [ ] Unify and combine the READMEs. 
 
-*[] Assist the User with repetitive tasks. 
+- [ ] Assist the User with repetitive tasks. 
 
 ## Routing: 
 
-*[] Respect the "outline", "invisible", "route" and non-copper layers with the autorouter. 
+- [ ] Respect the "outline", "invisible", "route" and non-copper layers with the autorouter. 
 
-*[] Respect the "outline", "invisible", "route" and non-copper layers with the toporouter. 
+- [ ] Respect the "outline", "invisible", "route" and non-copper layers with the toporouter. 
 
-*[] Add via placement to the toporouter. 
+- [ ] Add via placement to the toporouter. 
 
-*[] Respect the "keepout" layer. 
+- [ ] Respect the "keepout" layer. 
 
-*[] Importing routing style and other data from the netlist (if available). 
+- [ ] Importing routing style and other data from the netlist (if available). 
 
 ## GUIs: 
 
-*[] Implement the "lessgtk" GUI: 
+- [ ] Implement the "lessgtk" GUI: 
 
-*[] Separate layout window for artwork (primary screen). 
+   - [ ] Separate layout window for artwork (primary screen). 
 
-*[] Separate window for buttonbox and pull-down menu-items (secondary screen). 
+   - [ ] Separate window for buttonbox and pull-down menu-items (secondary screen). 
 
-*[] Activate buttonbox (popup dialog) with Right Mouse Button (RMB). 
+   - [ ] Activate buttonbox (popup dialog) with Right Mouse Button (RMB). 
 
-*[] More routing styles (in pull-down combo-box ?). 
+- [ ] More routing styles (in pull-down combo-box ?). 
 
-*[] Make the use and visibility of the trackball configurable. 
+- [ ] Make the use and visibility of the trackball configurable. 
 
-*[] HTML5 (+java) GUI (web based pcb layout designer). 
+- [ ] HTML5 (+java) GUI (web based pcb layout designer). 
 
-*[] Android GUI for tablets and smart-phones. 
+- [ ] Android GUI for tablets and smart-phones. 
 
-*[] QT GUI ? 
+- [ ] QT GUI ? 
 
-*[] wxWindows for native Microsoft windows look-and-feel UX. 
+- [ ] wxWindows for native Microsoft windows look-and-feel UX. 
 
 ## Netlist: 
 
-*[] Layout vs netlist/schematic check or just trust the "import schematic" netlist. 
+- [ ] Layout vs netlist/schematic check or just trust the "import schematic" netlist. 
 
-*[] Rebuilding a netlist from scratch, based on connectivity of copper layers/wire bridges. 
+- [ ] Rebuilding a netlist from scratch, based on connectivity of copper layers/wire bridges. 
 
-*[] Introduce a "wire" layer for wire bridges. 
+- [ ] Introduce a "wire" layer for wire bridges. 
 
-*[] Connectivity for wire bridges. 
+- [ ] Connectivity for wire bridges. 
 
-*[] Add a configurable watch for the source schematics. If the source is newer than pcb layout (on startup/during layout time) update the netlist [Off, Auto-mode or Interactive-mode (popup dialog)]. 
+- [ ] Add a configurable watch for the source schematics. If the source is newer than pcb layout (on startup/during layout time) update the netlist [Off, Auto-mode or Interactive-mode (popup dialog)]. 
 
-*[] Layer definition awareness (copper, non-copper, soldermask, comments, silk, outline, anti-mask, keepout). 
+- [ ] Layer definition awareness (copper, non-copper, soldermask, comments, silk, outline, anti-mask, keepout). 
 
-*[] Editable soldermask (gang solder mask clearance … for QFP, SO, PLCC, etc. package types). 
+- [ ] Editable soldermask (gang solder mask clearance … for QFP, SO, PLCC, etc. package types). 
 
-*[] Grouping of elements, traces and vias. 
+- [ ] Grouping of elements, traces and vias. 
 
-*[] Show / define solder paste (per pad, per part, per footprint, global percentage of pad area, etc.). 
+- [ ] Show / define solder paste (per pad, per part, per footprint, global percentage of pad area, etc.). 
 
-*[] Show / define IPC-356-D test points. 
+- [ ] Show / define IPC-356-D test points. 
 
-*[] Back annotation (output). 
+- [ ] Back annotation (output). 
 
-*[] Pin swapping. 
+- [ ] Pin swapping. 
 
-*[] Pinout awareness (in, out, inout, pas, pwr extracted from gschem schematic). 
+- [ ] Pinout awareness (in, out, inout, pas, pwr extracted from gschem schematic). 
 
-*[] Routing style awareness of traces (and watch dog functionality if a routing style definition is changed !). 
+- [ ] Routing style awareness of traces (and watch dog functionality if a routing style definition is changed !). 
 
-*[] Padstack definitions. 
+- [ ] Padstack definitions. 
 
-*[] Layer stackup definitions. 
+- [ ] Layer stackup definitions. 
 
-*[] Create multiple pcb executables during build time (bpcb for batch, gpcb for GTK, lpcb for lesstif). 
+- [ ] Create multiple pcb executables during build time (bpcb for batch, gpcb for GTK, lpcb for lesstif). 
 
-*[] Multiple Document Interface mode (lessGTK UI ?). 
+- [ ] Multiple Document Interface mode (lessGTK UI ?). 
 
-*[] Multiple Document Interface mode (lesstif UI ?). 
+- [ ] Multiple Document Interface mode (lesstif UI ?). 
 
 ## Developer Experience (DX): 
 
-*[] Travis-CI Continuous Integration for pcb on Travis (https://travis-ci.org). 
+- [ ] Travis-CI Continuous Integration for pcb on Travis (https://travis-ci.org). 
 
-*[] Circle-CI ? 
+- [ ] Circle-CI ? 
 
-*[x] Codacy automated code review 
+- [x] Codacy automated code review 
 
 ## Under the hood structural improvements:
 
-*[] Start a pcb-5.x.y development blueprint 
+- [ ] Start a pcb-5.x.y development blueprint 
 
-*[] Start a pcb-5.x.y branch "devel" ? 
+- [ ] Start a pcb-5.x.y branch "devel" ? 
 
-*[] Object Oriented approach in source tree / files. 
+- [ ] Object Oriented approach in source tree / files. 
 
-*[] libpcb for helper functions or abstraction stuff ? 
+- [ ] libpcb for helper functions or abstraction stuff ? 
 
-*[] Pin/pad/traces know to which net they belong (cross reference index). 
+- [ ] Pin/pad/traces know to which net they belong (cross reference index). 
 
-*[] Developer documentation ! 
+- [ ] Developer documentation ! 
 
-*[] Doxygenation of source files. 
+- [ ] Doxygenation of source files. 
 
-*[] Descriptions of "state machines" within actions and Drakon flow diagrams. 
+- [ ] Descriptions of "state machines" within actions and Drakon flow diagrams. 
 
 ## Plug-ins/Importers/Exporters: 
 
