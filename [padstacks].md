@@ -50,7 +50,7 @@ Examples: 1150 = 11.50 mm or 11500 μm, 150 = 1.50 mm or 1500 μm, 15 = 0.15 mm 
 
 c150h90 where “c” denotes a Circular land with a 1.50 diameter and H denotes a hole size of 0.90 mm
 
-v50h25 where a “v” denotes a via with a 0.50 mm land (default Circular land) and H denotes a 0.25 hole
+v50h25 where a “v” denotes a via with a 0.50 mm land (default Circular land) and H denotes a 0.25 mm hole
 
 s150h90 where “s” denotes a 1.50 Square land and H denotes a hole size of 0.90 mm
 
