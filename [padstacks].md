@@ -1,3 +1,5 @@
+See the Blue print on Launchpad: https://blueprints.launchpad.net/pcb/+spec/padstacks
+
 Hereafter follow some copy/paste snippets I found regarding padstacks and a naming convention.
 
 # IPC-7251 & 7351 Padstack Naming Convention
