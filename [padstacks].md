@@ -44,7 +44,7 @@ Note: Every number goes two places to the right and as many as needed to the lef
 
 Examples: 1150 = 11.50 mm or 11500 μm, 150 = 1.50 mm or 1500 μm, 15 = 0.15 mm or 150 μm.
 
-**This leads to one unit being 1/100th of a mm, or a centi-milimeter ... a [cmm] ;-)**
+**This leads to one unit being 1/100th of a mm, or a centi-milimeter ... a [cmm] :wink: **
 
 c150h90 where “c” denotes a Circular land with a 1.50 diameter and H denotes a hole size of 0.90
 
