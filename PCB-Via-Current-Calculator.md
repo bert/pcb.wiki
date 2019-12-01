@@ -40,7 +40,7 @@ Here are key points about via
 
 * As a first order approximation, the via can be modeled as a pi circuit with two capacitor and one inductor as shown in following circuit.
 
-[viamodel](viamodel.png)
+![viamodel](http://referencedesigner.com/blog/wp-content/uploads/2015/10/viamodel.png)
 
 * The two capacitors correspond to the top and the bottom pads and the inductor correspond to the drill from top to the bottom.
 
@@ -74,7 +74,7 @@ T = thickness of the PCB in inch,
 The Via Inducatance according to Howard Johnson can be given by the following formula
 ( which is not very accurate as it does not take into account the return path of the current).
 
-[via-inductance](http://referencedesigner.com/blog/wp-content/uploads/2015/10/via-inductance.png)
+![via-inductance](http://referencedesigner.com/blog/wp-content/uploads/2015/10/via-inductance.png)
 
 Where,
 
