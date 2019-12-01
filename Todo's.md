@@ -166,7 +166,9 @@
 
 - [ ] Load plug-ins on demand. 
 
-- [ ] Bill of Materials in MarkDown format (for OSH Park project descriptions and other net publishing). 
+- [ ] Bill of Materials in MarkDown format (for OSH Park project descriptions and other net publishing).
+
+- [ ] Separate the XY-coordinates list from the BOM exporter into a Pick-and-Place exporter, conforming to industry standard(s) and generate separate top side and bottom side files.
 
 - [ ] Ignore the "invisible" layer while generating gerber files. 
 
