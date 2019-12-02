@@ -36,7 +36,9 @@ u = Contour (Irregular Shape)
 
 d = D Shape (Square on one end and Circular on the other end)
 
-h = Hole
+h = Plated hole
+
+n = Non-plated hole
 
 v = Via
 
@@ -77,8 +79,6 @@ v30h15l3-6 where "v" denotes a 0.30 mm buried via with 0.15 Hole; 3 is the start
 These are the “Variants” or “Modifiers” that go after the basic padstack naming convention.
 
 These are used when the User needs to change the padstack default values either by a different dimension or a different shape. In instances where shapes are different this becomes a two letter code with the modifier first followed by the land shape letter.
-
-n = Non-plated Hole
 
 z = Inner Layer land dimension if different than the land on primary layer
 
