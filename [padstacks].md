@@ -22,7 +22,15 @@ This helps discriminate numeric values.
 
 Illegal characters that cannot be used (Microsoft requirement) include “ ” , ; : / \ [ ] ( ) . { } * & % # $ ! @ ^ =
 
-Basic Land Shape Letters
+Basic types:
+
+h = Plated through hole
+
+n = Non-plated through hole
+
+v = Via (can be blind or buried)
+
+Basic Land Shape Letters:
 
 c = Circular
 
@@ -35,12 +43,6 @@ b = Oblong
 u = Contour (Irregular Shape)
 
 d = D Shape (Square on one end and Circular on the other end)
-
-h = Plated through hole
-
-n = Non-plated through hole
-
-v = Via (can be blind or buried)
 
 Examples utilizing the padstack naming convention (all values are in metric units)
 
