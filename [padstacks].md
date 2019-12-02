@@ -119,10 +119,10 @@ used in place of the letter C in the padstack naming convention.
 If this is not true the modifiers can be added after the letter V to signify
 shape or dimensional changes to this default.
 
-USE of letter w: In addition to Vias the padstack naming convention can also be
+<del>USE of letter w: In addition to Vias the padstack naming convention can also be
 used for defining mounting holes.
 The letter W shall be used to define the mounting hole characteristics and any
-associated lands used for the surface lands (either plated or un-plated).
+associated lands used for the surface lands (either plated or un-plated).</del>
 
 Examples of double character modifiers:
 
