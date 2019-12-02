@@ -281,7 +281,7 @@ c100h150 = 1mm circular pad with 1.5mm hole with 1.5mm solder mask with
 ```
 
 typedef struct {
-  char shape;
+  char *shape;
         /*!< Basic land shape.\n
              Valid shapes are:
              <ol>
