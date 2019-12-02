@@ -277,3 +277,54 @@ c100h150 = 1mm circular pad with 1.5mm hole with 1.5mm solder mask with
 2.35mm plane clearance with 2.1mm keep-out
 
 # Possible implementation
+
+'''
+typedef struct {
+  char shape;
+        /*!< Basic land shape.\n
+             Valid shapes are:
+             <ol>
+                <li value="c">Circular.</li>
+                <li value="s">Square.</li>
+                <li value="r">Rectangle.</li>
+                <li value="b">Oblong.</li>
+                <li value="u">Contour (Irregular Shape).</li>
+                <li value="d">D Shape (Square on one end and Circular on the other end).</li>
+                <li value="h">Hole.</li>
+                <li value="v">Via.</li>
+              </ol> 
+         */
+  int primary_shape_size;
+        /*!< Primary value for the Basic shape size.\n
+             This leads to one unit being 1/100th of a mm, so 1.00 mm becomes 100.
+         */
+  char *shape_modifier;
+        /*!< Shape modifier.\n
+             Modifiers that are used when padstack shapes are different than the defaults.\n
+             Valid modifiers are:
+             <ol>
+               <li value="_">Separator of two numerical values.</li>
+               <li value="n">Non-plated hole.</li>
+               <li value="z">Inner Layer land dimension if different than the land on primary layer.</li>
+               <li value="x">Special modifier used alone or following other modifiers for lands on opposite side to primary layer land dimension.</li>
+               <li value="t">Thermal Relief; if different than IPC standard padstack – tid_od_sw for 4 spoke default.</li>
+               <li value="m">Solder Mask if different than default 1:1 scale of land.</li>
+               <li value="p">Solder Paste if different than default 1:1 scale of land.</li>
+               <li value="a">Assembly surface land if different than default 1:1 scale of land.</li>
+               <li value="y">Plane Clearance (Anti-pad) if the value is different than the Thermal OD.</li>
+               <li value="o">Offset Land Origin.</li>
+               <li value="k">Keep-out.</li>
+               <li value="r">Radius for Rounded Rectangular Land Shape.</li>
+               <li value="c">Chamfer for Chamfered Rectangular Land Shape.</li>
+             </ol> 
+         */
+  int secondary_shape_size;
+        /*!< Secondary value for the Basic shape size.\n
+             This leads to one unit being 1/100th of a mm, so 1.00 mm becomes 100.
+         */
+
+more to be added
+
+} PadStack;
+
+'''
