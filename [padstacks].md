@@ -253,6 +253,16 @@ b300_150b-50 = Oblong Land 3.0mm X 1.5mm w/Offset Origin negative 0.5mm
 r400_200po430_230 = Rectangle SMT land 4.00 X 2.00 with a Oblong Solder
 Paste size of 4.30 X 2.30
 
+## Example of Thermal Pads for QFN, SON, QFP and SOP
+
+Square Configurations
+
+s480p4s152 = 4.80mm Square Land with 4 Paste Mask Squares 1.52mm each
+
+s480p4s152cul50 = 4.80mm Square Land with 4 Paste Mask Squares 1.52mm each with 0.50mm Chamfer in Upper Left corner
+
+s480p4s152cul50r25 = 4.80mm Square Land with 4 Paste Mask Squares 1.52mm each with 0.50mm Chamfer in Upper Left corner with 0.25mm corner Radius
+
 ## Example of a Mounting Hole
 
 <del>w700h400z520m720 = This is a Plated Through Mounting hole for a #6-32 screw using a 4.00 diameter hole and having a circular 7.00 land on the primary and secondary side of the board, with a solder mask clearance that is 0.20 larger than the 7.20 land.
