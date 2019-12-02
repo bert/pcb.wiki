@@ -287,6 +287,12 @@ plane clearance with 1.5mm assembly outline with Thermal Relief w/4 spokes
 c100h150 = 1mm circular pad with 1.5mm hole with 1.5mm solder mask with
 2.35mm plane clearance with 2.1mm keep-out
 
+## TO-220 horizontal heatsink example
+
+Another example of padstyle of the top "layer 1" may be different to the inner and bottom layers is a TO-220 horizontal where you have a rectangular pad to connect with the heatsink of the device and have only a round pad on inner and the bottom layer.
+
+r1599_1039r25o510xc580zc580h385 = rectangular 15.99 mm x 10.39 mm, radius 0.25 mm corners for a pad on layer 1, where the centre of the rectangular pad is off-set 5.1 mm from the centre of the hole. Hole size is 3.85 mm. Pads on inner layers and the bottom size is a round 5.80 mm.
+
 # Possible implementation
 
 ```
