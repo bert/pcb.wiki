@@ -36,7 +36,7 @@ c = Circular
 
 r = Rectangle
 
-s = Square (a further constrained rectangle)
+s = Square (a specific kind of rectangle)
 
 b = Oblong
 
