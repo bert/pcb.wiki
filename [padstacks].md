@@ -115,7 +115,6 @@ Shape change is the last letter in the string prior to the dimension.
 USE of letter v: Vias can be named using the pad stack naming convention.
 Because most vias use lands that are circular in shape, the letter V will be
 used in place of the letter C in the padstack naming convention.
-
 If this is not true the modifiers can be added after the letter V to signify
 shape or dimensional changes to this default.
 
@@ -256,12 +255,10 @@ Paste size of 4.30 X 2.30
 
 ## Example of a Mounting Hole
 
-h700h400z520m720 = This is a Plated Through Mounting hole for a #6-32 screw
-using a 4.00 diameter hole and having a circular 7.00 land on the primary and
-secondary side of the board, with a solder mask clearance that is 0.20 larger
-than the 7.20 land.
-The internal lands are smaller than the external and are also circular 5.20 in
-diameter.
+<del>w700h400z520m720 = This is a Plated Through Mounting hole for a #6-32 screw using a 4.00 diameter hole and having a circular 7.00 land on the primary and secondary side of the board, with a solder mask clearance that is 0.20 larger than the 7.20 land.
+The internal lands are smaller that the external and are also circular 5.20 in diameter.
+
+w700hn400z520m720 = Non-plated version</del>
 
 n700h400z520m720 = Non-plated version
 
