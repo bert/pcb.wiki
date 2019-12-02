@@ -34,9 +34,9 @@ Basic Land Shape Letters:
 
 c = Circular
 
-s = Square
-
 r = Rectangle
+
+s = Square (a further constrained rectangle)
 
 b = Oblong
 
