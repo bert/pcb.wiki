@@ -278,7 +278,8 @@ c100h150 = 1mm circular pad with 1.5mm hole with 1.5mm solder mask with
 
 # Possible implementation
 
-'''
+```
+
 typedef struct {
   char shape;
         /*!< Basic land shape.\n
@@ -327,4 +328,5 @@ more to be added
 
 } PadStack;
 
-'''
+
+```
