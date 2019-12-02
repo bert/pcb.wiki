@@ -256,11 +256,9 @@ Paste size of 4.30 X 2.30
 ## Example of a Mounting Hole
 
 <del>w700h400z520m720 = This is a Plated Through Mounting hole for a #6-32 screw using a 4.00 diameter hole and having a circular 7.00 land on the primary and secondary side of the board, with a solder mask clearance that is 0.20 larger than the 7.20 land.
-The internal lands are smaller that the external and are also circular 5.20 in diameter.
+The internal lands are smaller that the external and are also circular 5.20 in diameter.</del>
 
-w700hn400z520m720 = Non-plated version</del>
-
-n700h400z520m720 = Non-plated version
+<del>w700hn400z520m720 = Non-plated version</del>
 
 ## Example of a Local Fiducial for Fine Pitch SMT Components
 
