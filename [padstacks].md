@@ -36,11 +36,11 @@ u = Contour (Irregular Shape)
 
 d = D Shape (Square on one end and Circular on the other end)
 
-h = Plated hole
+h = Plated through hole
 
-n = Non-plated hole
+n = Non-plated through hole
 
-v = Via
+v = Via (can be blind or buried)
 
 Examples utilizing the padstack naming convention (all values are in metric units)
 
