@@ -44,6 +44,8 @@ u = Contour (Irregular Shape)
 
 d = D Shape (Square on one end and Circular on the other end)
 
+o = Octagon shape.
+
 Examples utilizing the padstack naming convention (all values are in metric units)
 
 Note: Every number goes two places to the right and as many as needed to the left of the decimal
