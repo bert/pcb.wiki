@@ -32,17 +32,19 @@ v = Via (can be blind or buried)
 
 Basic Land Shape Letters:
 
-c = Circular
+e - Ellipse shape
 
-r = Rectangle
+c = Circular shape (a specific kind of ellipse)
 
-s = Square (a specific kind of rectangle)
+r = Rectangle shape
 
-b = Oblong
+s = Square shape (a specific kind of rectangle)
 
-u = Contour (Irregular Shape)
+b = Oblong shape
 
-d = D Shape (Square on one end and Circular on the other end)
+u = Contour shape (Irregular Shape)
+
+d = D shape (Square on one end and Circular on the other end)
 
 o = Octagon shape.
 
