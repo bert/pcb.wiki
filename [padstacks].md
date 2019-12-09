@@ -6,7 +6,7 @@ Hereafter follow some copy/paste snippets I found regarding padstacks and a nami
 
 ## INTRODUCTION
 
-The padstack consists of combinations of letters and numbers that represent
+The Padstack Naming Convention consists of combinations of letters and numbers that represent
 shape, or dimensions of lands on different layers of printed boards or documentation.
 The name of the padstack needs to represent all the various combinations.
 These are used in combination with the land pattern conventions defined herein
@@ -14,7 +14,7 @@ according to the rules established in the IPC-2220 Design standards.
 
 The first part of the padstack convention consists of a land shape.
 
-There are six basic land shape identifiers.
+There are eight basic land shape identifiers.
 
 Note: All alphabetical characters are “lower case”.
 
