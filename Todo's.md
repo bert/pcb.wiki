@@ -270,9 +270,9 @@
 
 - [x] pcb-4.2.0 (February 2019): bugfixes and new feature (requiring a file format change). 
 
-- [ ] pcb-4.2.1 (October 2019 ?): bugfixes and new features (not requiring a file format change). 
+- [ ] pcb-4.2.1 (December 2019 ?): bugfixes and new features (not requiring a file format change). 
 
-- [ ] pcb-4.2.2 (December 2019 ?): bugfixes and new features (not requiring a file format change). 
+- [ ] pcb-4.3.0 (March 2020 ?): bugfixes and new features (requiring a file format change). 
 
 - [ ] pcb-5.0.0 (December 202x ?):
 
