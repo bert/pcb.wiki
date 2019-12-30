@@ -1,5 +1,20 @@
 # PCB releases
 
+## pcb-4.2.0
+
+- [release notes](https://sourceforge.net/projects/pcb/files/pcb/pcb-4.2.0/pcb-4.2.0-README.txt/download)
+- [tarball](https://sourceforge.net/projects/pcb/files/pcb/pcb-4.2.0/pcb-4.2.0.tar.gz/download)
+- [checksums](https://sourceforge.net/projects/pcb/files/pcb/pcb-4.2.0/pcb-4.2.0.cksum/download)
+- [Windows installer](https://sourceforge.net/projects/pcb/files/pcb/pcb-4.2.0/pcbinst-4.2.0.exe/download)
+
+## pcb-4.1.3
+
+- [release notes](https://sourceforge.net/projects/pcb/files/pcb/pcb-4.1.3/pcb-4.1.3-README.txt/download)
+- [tarball](https://sourceforge.net/projects/pcb/files/pcb/pcb-4.1.3/pcb-4.1.3.tar.gz/download)
+- [checksums](https://sourceforge.net/projects/pcb/files/pcb/pcb-4.1.3/pcb-4.1.3.cksum/download)
+- [Windows installer](https://sourceforge.net/projects/pcb/files/pcb/pcb-4.1.3/pcbinst-4.1.3.exe/download)
+- [RPM spec file](https://sourceforge.net/projects/pcb/files/pcb/pcb-4.1.3/pcb-4.1.3-1.spec/download)
+
 ## pcb-4.1.2
 
 - [release notes](https://sourceforge.net/projects/pcb/files/pcb/pcb-4.1.2/pcb-4.1.2-README.txt/download)
