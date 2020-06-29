@@ -69,55 +69,128 @@ typedef struct
 ```
 Data will be read from the file, and populate an array (object_list?) of these objects. This array will then be looped over looking for matching keys in a second, sorted, array structure containing the next data structure. The second data structure describes a preference item.
 
-## Thoughts on format:
+```C
+/*! 
+ * \brief PreferenceItem data structure
+ */
+typedef struct
+{
+  /*! key that identifies the preference */
+  char * key; 
+  /*! Human readable name of the preference */
+  char * name;
+  /*! Text that describes what the preference influences */
+  char * help_text;
+  /*! Reader function that converts the value string into useful data */
+  void (*reader)(char * index_str, char * input_str, void * ptr);
+  /*! Writer function that converts the value back into a string */
+  void (*writer)(char * index_str, void * ptr);
+  /*! data pointer passed to reader and writer */
+  void * ptr;
+  /*! a string that can be used to initialize the preference */
+  char * default_str;
+} PreferenceItem;
+```
 
-One (1) preference per line.
+There will be a number of “reader”/“writer” functions implemented by default to handle common data types like floats, ints, coords, etc. The data pointer will be passed to the reader and writer functions, and could contain anything. But it probably is a pointer to the variable to be set by the converted value from the PreferenceFileItem. Using function pointers like this allows for a lot of flexibility in how subsystems can use this code. The reader functions, for example, may also be responsible for notifying a GUI that the preference has been updated.
 
-First word on the line (everything up to the first white space) is the name of the preference.
+Note: the default_str should initialize the value to something that is SAFE, i.e. something that will never, ever cause PCB to crash.
 
-Everything after the first word is the value of the preference.
+## Functions
 
-Somehow the file needs to delimit different preferences. Using lines seems like the natural thing to do, but this would preclude multiline strings. Perhaps that’s okay? I’m going to go with that for now.
+There are a number of key functions here: load_preferences, save_preferences, read_pref_file, write_pref_file, apply_preferences, collect_preferences, readers, and writers. Note that the file IO is being deliberately kept separate so that the actual file format is independent. Also, this allows data from a single file to be scanned more than once against different preference registries. We saw some pseudo-code for the load_preferences and save_preferences above (although it should have used apply_preferences and collect_preferences instead of spelling it out). So let's think about some of the others, again in pseudo-code (python…).
+
+```python
+def read_pref_file(filename):
+  with open(filename, r) as f:
+    f.seek(-1) # seek to the end
+    flen = f.tell()
+    r.rewind()
+    file_data = f.read(flen)
+ 
+  # make sure to add a null at the end so file_data[flen] is a null char.
+ 
+  # find all the new lines
+  lines = [0]
+  for i in range(flen):
+    c = data[i]
+    if c == "\n":
+      data[i] = '\0'
+      if i + 1 < flen:  # more data in file
+        lines.append(i+1)
+ 
+  keys = []
+  for l in lines:
+    # ignore lines that start with "#"
+    if data[l] == "#": continue
+    # ignore leading whitespace
+    i = l
+    while i < flen:
+      if data[l] in [" ", "\t"]:
+        i++
+ 
+      else:
+        keys.append[l]
+        break
+ 
+  if len(keys) == 0: return
+ 
+  values = []
+  for k in keys:
+    i = k
+    while i =< flen:
+      c = data[i]
+      if (c == '\0') or (i == flen-1):
+        # no value for this key
+        # point it at the key? At a null?
+        values.append(i)
+        break
+ 
+      elif c in [" ", "\t"]:
+        data[i] = '\0'
+        if i + 1 < flen:
+          values.append(i+1)
+        break
+ 
+      i++
+ ```
+
+## File Format
+
+* The file should contain 1 preference per line.
+
+* First word on the line (everything up to the first white space) is the name of the preference (key).
+
+* Everything after the first word is the value of the preference.
+
+* “#” should indicate a comment and the line should be ignored. Should I allow hashes in the middle of a line, or should everything after a hash be a comment? Colors are often specified with hashes in front, so, that might make it awkward. For now it will only be lines starting with hashes that are treated as comments.
+
+Using lines seems like the natural thing to do, but this precludes multi-line strings. Perhaps that’s okay? I’m going to go with that for now.
+
+Example:
+
+```
+# gtk preferences
+gtk-layer1-color #FF0000
+# snapping preferences
+snap-line-radius 42
+# drc preferences
+drc-linewidth-min 8 mil
+```
+
+The above would create a list with three key value pairs:
+
+| Key               | Value   |
+|-------------------|---------|
+| gtk-layer1-color  | #FF0000 |
+| snap-line-radius  | 42      |
+| drc-linewidth-min | 8 mil   |
 
 ## Thoughts on processing:
-
-I’d like to use function pointers for this purpose. That way subsystems can implement special converters if they want to. 
 
 I’ve also considered if there should be some type of hierarchical structure. Like for example, subsystems could register prefixes like “gtk-” with the system, and then the system passes them the preferences with that prefix. With the function calling system, I don’t think this is necessary. Although it is a good idea for subsystems to use such a prefix to make editing the files easier.
 
 ## Thoughts on implementation:
-
-There is a preference index structure (probably an object list) that contains:
-
-* The index (name) of the preference. This is a string that identifies it.
-
-* Help text. This is perhaps a carry over from the old systems, but is possibly a good idea. It’s original purpose was for generating the help text on the command line.
-
-* The function that should take the string and make it useful (reader). There will be several standard “readers” for things like floats, integers, strings, etc. This function should also *assign* the converted value to a data structure. What the return value is remains open for discussion.
-The prototype will be something like:
-
-   ``` C
-   void pref_float (char* index_str, char* input_str, void* ptr)
-   ```
-
-* The function that should take the value and make it a string (writer). Again, there will be several standard writers for various standard types. 
-The prototype will be something like: char* float_pref(index_str, ptr)
-
-* A user pointer. This is what gets passed to the functions in the ptr slot
-
-* A default value. This should be a *string* that can be an input to the reader function.
-
-```C
-typedef struct
-{
-  char * name;
-  char * help_text;
-  void (*reader)(char *, char *, void *);
-  void (*writer)(char *, void *);
-  void * ptr;
-  char * default_str;
-} PreferenceItem
-```
 
 The pointer is probably often going to be the item that should be populated with the preference value, but doesn’t have to be. It could be the general preferences structure, for example, if there’s more than one parameter that needs to be updated.
 
@@ -133,13 +206,13 @@ void read_pref_file (char * fname)
   FILE * fp;
   /* open the file for reading */
 }
+```
 
-/* void pref_float (char * index_str, char * input_str, void *ptr) 
+```C
+/* void pref_float (char * index_str, char * input_str, void *ptr)
  * This function takes an input string, converts it to a float, and assigns it to ptr.
- * Return type is void only because I haven’t figured out what to do with it, or to remind you 
- * that you have to set the value with the function.
- */
-
+ * Return type is void only because I haven’t figured out what to do with it, or to remind you
+ * that you have to set the value with the function. */
 void pref_float (index_str, input_str, ptr)
 {
   /* this function doesn’t care about index_str */
@@ -150,15 +223,14 @@ void pref_float (index_str, input_str, ptr)
   *fptr = fval;
   /* return 0; */
 }
+```
 
-/* char * float_pref(index_str, float fval) 
+```C
+/* char * float_pref(index_str, float fval)
  * This function takes an input float and converts it to a string for storage in a preferences file.
  * The caller owns the string memory that the result is stored in.
- * Should the float be a pointer to a float, or the float value itself?
- */
-
+ * Should the float be a pointer to a float, or the float value itself? */
 char * float_pref (index_str, float fval)
-
 {
   char tstr[128]; /* This ought to be big enough for anything we’re going to realistically throw at it. */
   char * fstr;
@@ -171,8 +243,4 @@ char * float_pref (index_str, float fval)
 }
 ```
 
-## Questions:
-
-If a user loads a new preferences file, does it need to notify anything that this happened?
-
-Presently, with preferences, values are updated immediately. This means that all preferences need to be such that changing them at any given moment doesn’t lead to disaster. However, this model also provides the flexibility that, if there isn’t such a preference, it can specify its own handler function which could take care of any of the necessary tasks to enact the change.
+## Questions: If a user loads a new preferences file, does it need to notify anything that this happened? Presently, with preferences, values are updated immediately. This means that all preferences need to be such that changing them at any given moment doesn’t lead to disaster. However, this model also provides the flexibility that, if there isn’t such a preference, it can specify its own handler function which could take care of any of the necessary tasks to enact the change.
