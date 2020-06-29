@@ -24,6 +24,51 @@ There’s an interesting question here about locales…
 
 5. The system should be partitionable such that a subsystem may keep track of their own preferences without having to interact with the preferences of any other subsystem.
 
+## Implementation Overview
+
+Preferences will be stored in a file as key/value pairs. An algorithm will read the file into a dictionary type structure, and then for every key it will look up that key in a “preferences registry”. The preferences registry will be a list of structures that include things like the name of the preference, some help text, default value, etc. and a pointer to a function that can be used to interpret the value string associated with the key. The function does its thing, and sets the destination variable with its value.
+
+To save preferences this works in just the reverse. There is also a “writer” function associated with preferences in the registry, and this is called to convert the data back into a string. We generate a series of key/value pairs that are then written to a text file.
+
+The key/value pair structures can be returned to the calling function to be retained for future inquiry. For example, maybe a plug-in chooses to store a preference in the main pcb preferences file. When pcb is initialized, if the plug-in isn't loaded yet, the preference will still be read and retained so that when the plug-in does load, the read value will be available to it for conversion.
+
+A python pseudo-code might look something like this:
+
+```python
+def load_preferences(filename, registry):
+  file_data = read_pref_file(filename)
+  for key, value in file_data:
+    if key in registry:
+      registry[key].reader(key, value, registry[key].ptr)
+ 
+  return file_data
+ 
+def save_preferences(filename, registry):
+  file_data = []
+  for key in registry:
+    file_data.append([key, registry[key].writer(key, registry[key].ptr)])
+ 
+  write_pref_file(file_data)
+  return len(file_data)
+```
+
+(why is it always so much easier in python?)
+
+## Data Structures
+
+We're going to draw heavily on the work that's already been done with the preferences (HIDAttributes) in designing the data structures for this system. The first data structure is what's populated when a preference file is read:
+
+```C
+typedef struct
+{
+  /*! key */
+  char * key;
+  /*! value */
+  char * value;
+} PreferenceFileItem;
+```
+Data will be read from the file, and populate an array (object_list?) of these objects. This array will then be looped over looking for matching keys in a second, sorted, array structure containing the next data structure. The second data structure describes a preference item.
+
 ## Thoughts on format:
 
 One (1) preference per line.
