@@ -1,4 +1,4 @@
-By Charles parker
+By Charles Parker
 
 
 Presently there are a couple. There’s GTK has one, and of course there’s the one that loads command line preferences. There’s also the menu system, which could be considered a preferences system.
