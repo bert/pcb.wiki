@@ -1,5 +1,6 @@
 By Charles Parker
 
+## Pre-existing systems:
 
 Presently there are a couple. There’s GTK has one, and of course there’s the one that loads command line preferences. There’s also the menu system, which could be considered a preferences system.
 
@@ -7,7 +8,7 @@ I’d like to centralize this system so that other parts of the code can take ad
 
 Several ideas come to mind about how to do this.
 
-Requirements:
+## Requirements:
 
 1. The system should be able to interact with specified preferences files. 
 This allows subsystems to create their own if they want. It will also allow the user to specify such a file at startup.
@@ -21,7 +22,9 @@ It should be allowed to be anything. Ultimately it’s a string when it’s stor
 4. The files should be human readable.
 There’s an interesting question here about locales…
 
-Thoughts on format:
+5. The system should be partitionable such that a subsystem may keep track of their own preferences without having to interact with the preferences of any other subsystem.
+
+## Thoughts on format:
 
 One (1) preference per line.
 
@@ -31,13 +34,13 @@ Everything after the first word is the value of the preference.
 
 Somehow the file needs to delimit different preferences. Using lines seems like the natural thing to do, but this would preclude multiline strings. Perhaps that’s okay? I’m going to go with that for now.
 
-Thoughts on processing:
+## Thoughts on processing:
 
 I’d like to use function pointers for this purpose. That way subsystems can implement special converters if they want to. 
 
 I’ve also considered if there should be some type of hierarchical structure. Like for example, subsystems could register prefixes like “gtk-” with the system, and then the system passes them the preferences with that prefix. With the function calling system, I don’t think this is necessary. Although it is a good idea for subsystems to use such a prefix to make editing the files easier.
 
-Thoughts on implementation:
+## Thoughts on implementation:
 
 There is a preference index structure (probably an object list) that contains:
 
@@ -123,7 +126,7 @@ char * float_pref (index_str, float fval)
 }
 ```
 
-Questions:
+## Questions:
 
 If a user loads a new preferences file, does it need to notify anything that this happened?
 
