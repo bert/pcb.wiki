@@ -243,4 +243,8 @@ char * float_pref (index_str, float fval)
 }
 ```
 
-## Questions: If a user loads a new preferences file, does it need to notify anything that this happened? Presently, with preferences, values are updated immediately. This means that all preferences need to be such that changing them at any given moment doesn’t lead to disaster. However, this model also provides the flexibility that, if there isn’t such a preference, it can specify its own handler function which could take care of any of the necessary tasks to enact the change.
+## Questions:
+
+If a user loads a new preferences file, does it need to notify anything that this happened?
+
+Presently, with preferences, values are updated immediately. This means that all preferences need to be such that changing them at any given moment doesn’t lead to disaster. However, this model also provides the flexibility that, if there isn’t such a preference, it can specify its own handler function which could take care of any of the necessary tasks to enact the change.
