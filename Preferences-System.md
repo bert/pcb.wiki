@@ -9,16 +9,16 @@ Several ideas come to mind about how to do this.
 
 Requirements:
 
-1.The system should be able to interact with specified preferences files. 
+1. The system should be able to interact with specified preferences files. 
 This allows subsystems to create their own if they want. It will also allow the user to specify such a file at startup.
 
-2.The system should manage the reading and writing of the files transparently.
+2. The system should manage the reading and writing of the files transparently.
 We don’t want developers to have to think too hard about how this works.
 
-3.The system should not put constraints on what can be contained by the preference. 
+3. The system should not put constraints on what can be contained by the preference. 
 It should be allowed to be anything. Ultimately it’s a string when it’s stored and read, but it should be convertible into any data type.
 
-4.The files should be human readable.
+4. The files should be human readable.
 There’s an interesting question here about locales…
 
 Thoughts on format:
