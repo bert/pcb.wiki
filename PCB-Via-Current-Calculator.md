@@ -69,14 +69,14 @@ T = thickness of the PCB in inch,
 
 ### Via Inductance
 
-The Via Inducatance according to Howard Johnson can be given by the following formula
+The Via Inductance according to Howard Johnson can be given by the following formula
 ( which is not very accurate as it does not take into account the return path of the current).
 
 ![via-inductance](http://referencedesigner.com/blog/wp-content/uploads/2015/10/via-inductance.png)
 
 Where,
 
-d = via barrel length in inches,
+d = via barrel diameter in inches,
 
 h = thickness of the PCB in inches
 
