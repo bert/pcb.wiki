@@ -1,8 +1,6 @@
 # PCB Via Current Calculator
 
-Calculates the current a via needs to raise its temperature over ambient per IPC-2152.
-
-Other via properties include:
+Include:
 
 - Via capacitance
 - Via inductance
@@ -14,7 +12,7 @@ Other via properties include:
 - Via thermal resistance
 - Via voltage drop
 - Via power dissipation in dBm
-
+- Calculation of the current a via needs to raise its temperature over ambient as per IPC-2152.
 
 ## PCB Via for High Speed Design
 
