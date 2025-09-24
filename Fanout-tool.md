@@ -6,10 +6,10 @@
 
   Required attributes are:
   - ```fanout_style``` (enumerated, for valid values see below),
-  - <b>"number_of_columns"</b> (integer),
-  - <b>"number_of_rows"</b> (integer),
-  - <b>"pad_diameter"</b> (double),
-  - <b>"pad_clearance"</b> (double),
-  - <b>"pad_soldermask_clearance"</b> (double),
-  - <b>"courtyard_length"</b> (double),
-  - <b>"courtyard_width"</b> (double).
+  - ```number_of_columns``` (integer),
+  - ```number_of_rows``` (integer),
+  - ```pad_diameter``` (double),
+  - ```pad_clearance``` (double),
+  - ```pad_soldermask_clearance``` (double),
+  - ```courtyard_length``` (double),
+  - ```courtyard_width``` (double).
