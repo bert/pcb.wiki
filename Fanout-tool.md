@@ -22,7 +22,9 @@
   - ```courtyard_length``` (double),
   - ```courtyard_width``` (double).
 
+[!WARNING]
 - Save your work, or make a back-up copy.
+
 - Invoke the tool with:
 
 ```:Fanout(U1)```
