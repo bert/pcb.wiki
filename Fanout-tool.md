@@ -5,7 +5,7 @@
 - Add necessary attributes to the footprint, either in the .fp file or in the instance in the pcb layout.
 
   Required attributes are:
-  - <b>"fanout_style"</b> (enumerated, for valid values see below),
+  - ```fanout_style``` (enumerated, for valid values see below),
   - <b>"number_of_columns"</b> (integer),
   - <b>"number_of_rows"</b> (integer),
   - <b>"pad_diameter"</b> (double),
