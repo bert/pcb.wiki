@@ -6,6 +6,14 @@
 
   Required attributes are:
   - ```fanout_style``` (enumerated, for valid values see below),
+    Valid values for ```fanout_style``` are:
+    - ```FANOUT_THROUGH_VIA_IN_PAD```,
+    - ```FANOUT_BLIND_VIA_IN_PAD``` (not yet implemented),
+    - ```FANOUT_MICRO_VIA_IN_PAD``` (not yet implemented),
+    - ```FANOUT_QUADRANT_DOG_BONE_THROUGH_VIA``` (not yet implemented),
+    - ```FANOUT_QUADRANT_DOG_BONE_BLIND_VIA``` (not yet implemented),
+    - ```FANOUT_QUADRANT_DOG_BONE_MICRO_VIA``` (not yet implemented).
+
   - ```number_of_columns``` (integer),
   - ```number_of_rows``` (integer),
   - ```pad_diameter``` (double),
@@ -14,10 +22,5 @@
   - ```courtyard_length``` (double),
   - ```courtyard_width``` (double).
 
-  Valid values for ```fanout_style``` are:
-  - ```FANOUT_THROUGH_VIA_IN_PAD```,
-  - ```FANOUT_BLIND_VIA_IN_PAD``` (not yet implemented),
-  - ```FANOUT_MICRO_VIA_IN_PAD``` (not yet implemented),
-  - ```FANOUT_QUADRANT_DOG_BONE_THROUGH_VIA``` (not yet implemented),
-  - ```FANOUT_QUADRANT_DOG_BONE_BLIND_VIA``` (not yet implemented),
-  - ```FANOUT_QUADRANT_DOG_BONE_MICRO_VIA``` (not yet implemented).
+- Invoke the tool with:
+```:Fanout(U1)```
