@@ -2,7 +2,7 @@
 
 ## Step-by-step
 
-> [!NOTE>
+> [!NOTE]
 > Add necessary attributes to the footprint, either in the .fp file or in the instance in the pcb layout.
 >
 >  Required attributes are:
