@@ -11,6 +11,7 @@
 >    Valid values for ```fanout_style``` are:
 >    - ```FANOUT_THROUGH_VIA_IN_PAD```, puts a via in every pad that is found in the footprint.
        Checks preventing via annulus overlapping the pad are done.
+       The via is not tented.
 >    - ```FANOUT_BLIND_VIA_IN_PAD``` (not yet implemented),
 >    - ```FANOUT_MICRO_VIA_IN_PAD``` (not yet implemented),
 >    - ```FANOUT_QUADRANT_DOG_BONE_THROUGH_VIA``` (not yet implemented),
