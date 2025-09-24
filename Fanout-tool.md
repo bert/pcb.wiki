@@ -6,7 +6,7 @@
 
   Required attributes are:
   - <b>"fanout_style"</b> (enumerated, for valid values see below),
-  - <b>"number_of_columns"",/b> (integer),
+  - <b>"number_of_columns"</b> (integer),
   - <b>"number_of_rows"</b> (integer),
   - <b>"pad_diameter"</b> (double),
   - <b>"pad_clearance"</b> (double),
