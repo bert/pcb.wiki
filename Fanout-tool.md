@@ -26,6 +26,6 @@
 > [!WARNING]
 > Save your work, or make a back-up copy.
 
-- Invoke the tool with:
+Invoke the tool with:
 
 ```:Fanout(U1)```
