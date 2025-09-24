@@ -7,6 +7,7 @@
 >
 >  Required attributes are:
 >  - ```fanout_style``` (enumerated, for valid values see below),
+>
 >    Valid values for ```fanout_style``` are:
 >    - ```FANOUT_THROUGH_VIA_IN_PAD```,
 >    - ```FANOUT_BLIND_VIA_IN_PAD``` (not yet implemented),
