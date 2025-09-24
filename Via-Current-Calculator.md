@@ -17,7 +17,7 @@ Include:
 ## PCB Via for High Speed Design
 
 The topic of PCB via and its capacitance with reference to the High Speed design was briefly discussed
-in the book Signal Integrity for PCB Designers, [here](http://referencedesigner.com/books/si/via-capacitance.php) .
+in the book Signal Integrity for PCB Designers.
 The topic requires a little more in depth analysis in 1 GHz and beyond range.
 
 Here are key points about via
