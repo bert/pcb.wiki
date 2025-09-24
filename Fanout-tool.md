@@ -6,7 +6,7 @@
 > Add necessary attributes to the footprint, either in the .fp file or in the instance in the pcb layout.
 >
 >  Required attributes are:
->  - ```fanout_style``` (enumerated, for valid values see below),
+>  - ```fanout_style``` (enumerated),
 >
 >    Valid values for ```fanout_style``` are:
 >    - ```FANOUT_THROUGH_VIA_IN_PAD```,
