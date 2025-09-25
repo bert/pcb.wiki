@@ -32,6 +32,18 @@
 
   A via that extends from the top to the bottom of the board.
 
+- Tented Via:
+
+  A tented via is covered and sealed with a layer of solder mask, creating a
+  protective, tent-like enclosure over the opening.
+  This process provides several benefits, including preventing solder from
+  wicking into the via, offering protection from environmental factors like
+  dust and corrosion, preventing short circuits caused by stray solder, and
+  helping to isolate electrical nets.
+  However, it can hinder repair and probing, impede heat transfer, and risk
+  trapping gases or etchants within the via, which can lead to long-term
+  reliability issues.
+
 - Blind Via:
 
   A via that begins on an outer layer and ends on an inner layer.
