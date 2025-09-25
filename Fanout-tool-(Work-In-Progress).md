@@ -1,4 +1,4 @@
-# [TODO] fanout tool for BGA footprints
+# Fanout tool for BGA footprints
 
 ## Step-by-step
 
