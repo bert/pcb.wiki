@@ -148,5 +148,4 @@ Invoke the fanout tool with:
 
 ```:Fanout(U1)```
 
-Update the ratlines by pressing:
-```CTRL``` + ```O``` simultaneously.
+Update the ratlines by pressing the ```O``` key.
