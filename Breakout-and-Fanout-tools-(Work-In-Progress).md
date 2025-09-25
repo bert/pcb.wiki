@@ -12,11 +12,11 @@
 
   When adding fanouts to the BGA, enabling routing on the inner
   layer, the pattern may vary considerably depending on the layer
-  stackup, via model, and pin density. The pattern may range from
-  simple quadrant-matrix to a set of complex alternating
-  arrangements. Using the appropriate fanout patttern will make a
-  significant difference on the success of breakouk and routing
-  of the BGA.
+  stackup, via model, and pin density.
+  The pattern may range from simple quadrant-matrix to a set of
+  complex alternating arrangements.
+  Using the appropriate fanout patttern will make a significant difference
+  on the success of breakouk and routing of the BGA.
 
 - Escape Route:
 
@@ -24,8 +24,9 @@
 
 - Perimeter:
 
-  Outline of the package. Sometimes the perimeter extends a short
-  distance to stay clear of vias which are part of the breakout.
+  Outline of the package.
+  Sometimes the perimeter extends a short distance to stay clear of vias
+  which are part of the breakout.
 
 - Through Via:
 
@@ -125,7 +126,7 @@
 >
 >    Valid values for ```fanout_style``` are:
 >    - ```FANOUT_THROUGH_VIA_IN_PAD```, puts a via in every pad that is found in the footprint.
-       Checks preventing via annulus overlapping the pad are done.
+       Checks preventing the via annulus is overlapping the pad diameter are done.
        The via is not tented.
 >    - ```FANOUT_BLIND_VIA_IN_PAD``` (not yet implemented),
 >    - ```FANOUT_MICRO_VIA_IN_PAD``` (not yet implemented),
