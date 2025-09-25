@@ -27,7 +27,7 @@
 >  - ```courtyard_width``` (double).
 
 > [!WARNING]
-> Save your work, or make a back-up copy.
+> Save your work, or make a back-up copy before.
 
 Invoke the fanout tool with:
 
