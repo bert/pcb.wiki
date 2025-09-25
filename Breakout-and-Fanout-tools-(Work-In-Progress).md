@@ -133,6 +133,10 @@
   capacitors required, thereby increasing the space available
   for signal routing.
 
+- Refdes:
+  Short for "reference designator". The ```refdes``` for a BGA package typically
+  starts with the capital "U", followed by a sequence number.
+
 ## Step-by-step
 
 > [!NOTE]
@@ -172,20 +176,13 @@ Update the ratlines by pressing the ```O``` key.
 
 Below follows a rough outline of what the execution of events could look like:
 
-- Get a list of elements selected.
+- Check whether an argument was passed. If not, terminate the function.
 
-- For each selected element do:
+- Check whether a single ```refdes``` was passed. If more than 1 ```refdes``` is passed, terminate the function.
 
-  - Check if the element is a BGA package (check for attributes).
-    If that doesn't work start guessing around and ask the User
-   for confirmation.
+- Create a ```fanout``` struct to store information in.
 
-  - Get the part description (check for attribute).
+- Get the ```refdes``` of the argument.
 
-  - Get the package length and width dimensions (check for
-    attributes).
-
-  - Determine the bounding box for the breakout traces handover
-    (typically something like the outline +1 mm or the courtyard
-    dimensions).
+- Find the element in the PCB layout struct.
 
