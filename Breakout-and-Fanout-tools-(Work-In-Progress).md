@@ -134,7 +134,8 @@
   for signal routing.
 
 - Refdes:
-  Short for "reference designator". The ```refdes``` for a BGA package typically
+
+  Short for "Reference designator". The ```refdes``` for a BGA package typically
   starts with the capital "U", followed by a sequence number.
 
 ## Step-by-step
