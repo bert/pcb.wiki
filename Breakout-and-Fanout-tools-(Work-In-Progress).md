@@ -28,6 +28,11 @@
   Sometimes the perimeter extends a short distance to stay clear of vias
   which are part of the breakout.
 
+- Via:
+
+  A plated hole connecting different layers of a Printed Circuit Board,
+  or PCB.
+
 - Through Via:
 
   A via that extends from the top to the bottom of the board.
