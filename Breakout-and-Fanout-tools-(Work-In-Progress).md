@@ -1,6 +1,6 @@
 # Breakout and Fanout tools for BGA footprints
 
-Definitions:
+## Definitions
 
 - Breakout:
 
@@ -149,3 +149,25 @@ Invoke the fanout tool with:
 ```:Fanout(U1)```
 
 Update the ratlines by pressing the ```O``` key.
+
+## Notes for developers
+
+Below follows a rough outline of what the execution of events could look like:
+
+- Get a list of elements selected.
+
+- For each selected element do:
+
+  - Check if the element is a BGA package (check for attributes).
+    If that doesn't work start guessing around and ask the User
+   for confirmation.
+
+  - Get the part description (check for attribute).
+
+  - Get the package length and width dimensions (check for
+    attributes).
+
+  - Determine the bounding box for the breakout traces handover
+    (typically something like the outline +1 mm or the courtyard
+    dimensions).
+
