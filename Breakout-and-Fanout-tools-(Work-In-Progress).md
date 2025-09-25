@@ -4,19 +4,19 @@ Definitions:
 
 - Breakout:
 
-    The combination of fanouts and escape traces,
-    which allow routing out of the BGA pad array to the perimeter of the device
-    prior to general routing of the PCB.</dd>
+     The combination of fanouts and escape traces,
+     which allow routing out of the BGA pad array to the perimeter of the device
+     prior to general routing of the PCB.
 
 - Fanout Pattern:
 
-    When adding fanouts to the BGA, enabling routing on the inner
-    layer, the pattern may vary considerably depending on the layer
-    stackup, via model, and pin density. The pattern may range from
-    simple quadrant-matrix to a set of complex alternating
-    arrangements. Using the appropriate fanout patttern will make a
-    significant difference on the success of breakouk and routing
-    of the BGA.<
+     When adding fanouts to the BGA, enabling routing on the inner
+     layer, the pattern may vary considerably depending on the layer
+     stackup, via model, and pin density. The pattern may range from
+     simple quadrant-matrix to a set of complex alternating
+     arrangements. Using the appropriate fanout patttern will make a
+     significant difference on the success of breakouk and routing
+     of the BGA.
 
 ## Step-by-step
 
