@@ -50,7 +50,7 @@ Definitions:
   of layers and are stacked together to result in a span between
   any two layers.
 
- - >NSEW Breakout:
+ - NSEW Breakout:
 
   North, South, East, and West routing of the escape traces.
   This means the escape traces are routed in all four directions on
