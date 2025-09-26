@@ -6,7 +6,7 @@ Retrieved from:  https://www.tablix.org/~avian/nelma/
 Last release was in 2010 and should be considered a working prototype.
 For similar software, please see OpenEMS and GSvit.
 If you are interested in developing Nelma further, a good place to start is the
-[paper](https://www.tablix.org/~avian/blog/papers/nelma_cap.pdf) that describes the
+[paper](https://github.com/bert/nelma/tree/master/doc/nelma_cap.pdf) that describes the
 mathematical background and the README and read_first.em files in the source distribution.
 
 Nelma is a (command line) tool for numerically calculating various electrical properties
