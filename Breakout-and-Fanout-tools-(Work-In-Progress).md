@@ -189,8 +189,8 @@ Below follows a rough outline of what the execution of events could look like:
 
 - Determine the number of horizontal routes in a channel:
 
-  $$number of horizontal routes = \frac{vertical pitch - pad diameter}{trace width + trace clearance}$$
+  $$`number of horizontal routes` = \frac{`vertical pitch `-` pad diameter`}{`trace width `+` trace clearance`}$$
 
 - Determine the number of vertical routes in a channel:
 
-  $$number of vertical routes = \frac{horizontal pitch - pad diameter}{trace width + trace clearance}$$
+  $$`number of vertical routes` = \frac{`horizontal pitch `-` pad diameter`}{`trace width `+` trace clearance`}$$
