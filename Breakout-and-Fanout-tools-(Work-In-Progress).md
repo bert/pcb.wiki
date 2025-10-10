@@ -187,4 +187,4 @@ Below follows a rough outline of what the execution of events could look like:
 
 - Find the element in the PCB layout struct.
 
-\${n_hor = \frac{vert_pitch - pad_diam}{trace_width + trace_clearance})
+$$n_hor = \frac{vert_pitch - pad_diam}{trace_width + trace_clearance}$$
