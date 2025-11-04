@@ -57,7 +57,7 @@ As a first order the capacitance of the via can be given by the following formul
 
 $$C=\frac{0.55 \dot \epsilon_r \dot T \dot D_1}{D_2 - D_1}
 
-![via-capacitance](http://referencedesigner.com/blog/wp-content/uploads/2015/10/via-capacitance.png)
+![via-capacitance](http://referencedesigner.com/blog/wp-content/uploads/2015/10/via-capacitance.png)$$
 
 Where,
 
